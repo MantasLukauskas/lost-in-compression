@@ -71,5 +71,6 @@ via `analyze_full.py` + `make_tables.py` without any API calls.
 - **Language scope.** Ten languages / five scripts; Russian was intentionally
   excluded and Ukrainian included for Cyrillic coverage.
 - **Case-marking probe.** The Lithuanian probe items are constructed from a
-  closed template inventory; probe results in the paper are marked
-  *preliminary* pending native-speaker validation.
+  closed template inventory and were reviewed by a native speaker; probe
+  results in the paper remain marked *preliminary* pending the design
+  extensions listed in the paper's Appendix D.
