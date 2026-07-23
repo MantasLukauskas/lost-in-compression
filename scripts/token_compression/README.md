@@ -74,9 +74,9 @@ python run_full_eval.py --model nexos-kimi-k2-6 --n-items 150 \
   (acc_full - acc_no_context)`; transfer gap `tau = U_EN - U_lang`;
   uncertainty via vectorized item-level paired bootstrap (2,000 resamples,
   fixed seed) in `analyze_full.py`.
-- **Answer parsing** (`run_pilot_eval.parse_answer`): script-agnostic —
-  word-boundary regexes fail adjacent to CJK/Arabic/Devanagari characters,
-  and verbose CoT models emit reasoning before the letter.
+- **Answer parsing** (`run_pilot_eval.parse_answer`): script-agnostic,
+  because word-boundary regexes fail adjacent to CJK/Arabic/Devanagari
+  characters, and verbose CoT models emit reasoning before the letter.
 - **Kompress-v2** must be audited through `KompressCompressor` directly;
   the higher-level `UniversalCompressor` routes plain text to a no-op.
 - **XProvence** ships a custom config incompatible with current

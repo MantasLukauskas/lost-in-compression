@@ -1,4 +1,4 @@
-# Data & artifact card — *Lost in Compression*
+# Data & artifact card: *Lost in Compression*
 
 This card documents the released artifacts for the paper *Lost in Compression:
 A Controlled Cross-Lingual Audit of Extractive Prompt Compressors*. Code is
@@ -22,8 +22,8 @@ and align them by parallel item/document IDs at run time.
 - `microsoft/llmlingua-2-xlm-roberta-large-meetingbank` (MIT)
 - `microsoft/llmlingua-2-bert-base-multilingual-cased-meetingbank` (MIT)
 - `chopratejas/kompress-v2-base` via `headroom-ai[ml]` (Apache-2.0)
-- `naver/xprovence-reranker-bgem3-v1` and `...-v2` (XProvence; CC BY-NC-ND 4.0 — research use)
-- `facebook/nllb-200-distilled-600M` (CC-BY-NC-4.0 — arbitrage arm only)
+- `naver/xprovence-reranker-bgem3-v1` and `...-v2` (XProvence; CC BY-NC-ND 4.0, research use)
+- `facebook/nllb-200-distilled-600M` (CC-BY-NC-4.0, arbitrage arm only)
 
 **Target models** (11, evaluated via vendor APIs; outputs released, weights
 not): GPT-5.4-mini, GPT-5.6-luna, Claude Haiku 4.5, Gemini 3.5 Flash, and
