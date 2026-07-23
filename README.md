@@ -40,9 +40,9 @@ for the step-by-step pipeline.
 
 Code: Apache-2.0 (see `LICENSE`). Model outputs and derived tables:
 CC-BY-4.0. Redistributed evaluation text inherits the source dataset
-licenses (Belebele and MultiEURLEX are CC-BY-SA); the XProvence and NLLB
-checkpoints are non-commercial (CC-BY-NC) and are downloaded from their
-original repositories at run time. Details in
+licenses (Belebele and MultiEURLEX are CC-BY-SA); the XProvence checkpoints
+(CC BY-NC-ND 4.0) and NLLB (CC-BY-NC-4.0) are non-commercial and are
+downloaded from their original repositories at run time. Details in
 [`results/token_compression/DATA_CARD.md`](results/token_compression/DATA_CARD.md).
 
 ## Citation

@@ -224,7 +224,7 @@ def fig_premium() -> None:
 
 
 if __name__ == "__main__":
-    print("Generuojamos figuros:")
+    print("Generating figures:")
     fig_rate_curves()
     fig_method_gap()
     fig_longctx()

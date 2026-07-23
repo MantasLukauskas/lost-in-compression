@@ -41,7 +41,7 @@ def main() -> None:
                  "orig_o200k", "achieved_o200k"])
     have = set(zip(existing["passage_id"], existing["lang"], existing["method"],
                    [None if pd.isna(r) else r for r in existing["rate"]]))
-    print(f"Cache turi {len(existing)} eiluciu")
+    print(f"Cache has {len(existing)} rows")
 
     long_df = load_belebele_aligned()
     item_ids = sorted(long_df["item_id"].unique())[: args.n_items]
@@ -85,7 +85,7 @@ def main() -> None:
 
     df = pd.concat([existing, pd.DataFrame(rows)], ignore_index=True)
     df.to_parquet(out)
-    print(f"\n{len(df)} kompresiju ({len(rows)} nauju) -> {out}")
+    print(f"\n{len(df)} compressions ({len(rows)} new) -> {out}")
     print(df.groupby(["method", "rate"], dropna=False)["achieved_o200k"].mean().round(3).to_string())
 
 

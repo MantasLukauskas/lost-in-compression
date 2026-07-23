@@ -42,6 +42,7 @@ Qwen 3.7 Plus).
 | `full/transfer_gaps_<slug>.csv` | Transfer gap vs EN with 95% bootstrap CI, significance flag |
 | `full/headroom_<slug>.csv` | Deepest keep-rate with normalized score ≥ 0.8 |
 | `pilot/longctx_*.jsonl`, `pilot/eurlex_*`, `pilot/arbitrage_comparison.csv` | Auxiliary arms |
+| `pilot/probe_items_draft.csv`, `pilot/probe_prelim*.{jsonl,csv}` | Case-marking probe items (template-generated, native-speaker reviewed) and preliminary run |
 | `paper/figures/`, `paper/tables/` | Generated figures and LaTeX table fragments |
 
 `_ext` = 4 script-diversity languages (UK/ZH/AR/HI); `_mbert6` = mBERT

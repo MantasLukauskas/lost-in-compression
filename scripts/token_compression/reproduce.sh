@@ -71,10 +71,11 @@ for m in $REPL_MODELS; do
     --rates 0.5,0.33 --out-suffix _newmodel
 done
 
-echo "== 7/9 Analysis (transfer gaps + headroom) =="
+echo "== 7/9 Analysis (transfer gaps + headroom + cluster sensitivity) =="
 for m in $MODELS $REPL_MODELS; do
   $PY analyze_full.py --slug "$(slug "$m")"
 done
+$PY analyze_cluster_sensitivity.py
 
 echo "== 8/9 Figures =="
 $PY make_figures.py

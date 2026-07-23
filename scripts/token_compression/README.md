@@ -53,6 +53,10 @@ Order matters only where noted; every step is idempotent/incremental.
 | 8. Analysis | `analyze_full.py --slug <slug>` | `full/scores_*.csv`, `transfer_gaps_*.csv`, `headroom_*.csv` |
 | 8b. Cluster-bootstrap sensitivity | `analyze_cluster_sensitivity.py` | `full/cluster_sensitivity_*.csv` |
 | 9. Figures / tables | `make_figures.py`, `make_tables.py` | `paper/figures/`, `paper/tables/` |
+| 10. Case-marking probe (optional) | `gen_probe_items.py`, `make_probe_review.py`, `run_probe_prelim.py` | `pilot/probe_items_draft.csv`, `pilot/probe_prelim*.{jsonl,csv}` |
+
+The probe items must pass native-speaker review (`make_probe_review.py`
+builds the review UI) before `run_probe_prelim.py` is meaningful.
 
 Replication targets use a reduced grid, e.g.:
 

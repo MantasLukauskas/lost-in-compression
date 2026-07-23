@@ -75,7 +75,7 @@ def compress_phase(items: pd.DataFrame, methods: list[str]) -> pd.DataFrame:
     existing = pd.read_parquet(CACHE_PATH) if CACHE_PATH.exists() else pd.DataFrame(
         columns=["key", "lang", "method", "rate", "compressed", "orig_o200k", "achieved_o200k"])
     have = set(zip(existing["key"], existing["lang"], existing["method"], existing["rate"]))
-    print(f"Extra cache turi {len(existing)} eiluciu")
+    print(f"Extra cache has {len(existing)} rows")
     rows = []
 
     def flush():
@@ -139,7 +139,7 @@ def compress_phase(items: pd.DataFrame, methods: list[str]) -> pd.DataFrame:
         del xp
 
     flush()
-    print(f"Extra cache: {len(existing)} eiluciu")
+    print(f"Extra cache: {len(existing)} rows")
     print(existing.groupby(["method", "rate", "lang"])["achieved_o200k"].mean().round(2).to_string())
     return existing
 

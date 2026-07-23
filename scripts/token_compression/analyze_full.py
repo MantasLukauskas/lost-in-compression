@@ -28,7 +28,7 @@ def main() -> None:
     args = parser.parse_args()
 
     files = sorted(FULL_DIR.glob(f"full_belebele_{args.slug}*.jsonl"))
-    print("Failai:", [f.name for f in files])
+    print("Files:", [f.name for f in files])
     df = pd.concat([pd.read_json(f, lines=True) for f in files], ignore_index=True)
     df = df.drop_duplicates(["item_id", "lang", "condition", "rate"], keep="last")
     df["correct"] = df["correct"].astype(float)
@@ -122,7 +122,7 @@ def main() -> None:
     if (gaps["method"] == "ll2_mbert").any():
         print("\nTransfer gaps vs EN (ll2_mbert):")
         print(gaps[gaps["method"] == "ll2_mbert"].to_string(index=False))
-    print("\nHeadroom (giliausias rate su norm_score >= 0.8):")
+    print("\nHeadroom (deepest rate with norm_score >= 0.8):")
     print(hr.to_string())
 
 

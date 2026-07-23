@@ -4,6 +4,9 @@ Reads results/token_compression/pilot/probe_items_draft.csv and writes
 probe_review.html next to it. Open the HTML in any browser: mark each item
 as OK / needs fixing (with a comment), progress is kept in localStorage,
 and the finished review exports to probe_review_marks.csv.
+
+The review UI is intentionally in Lithuanian: the probe targets Lithuanian
+case morphology and the reviewer must be a native speaker.
 """
 
 import json
