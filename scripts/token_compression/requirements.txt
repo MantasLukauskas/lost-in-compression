@@ -1,0 +1,20 @@
+# Pinned versions used for the paper experiments (Python 3.12, macOS/MPS).
+pandas==3.0.2
+numpy==2.4.4
+pyarrow==24.0.0
+datasets==5.0.0
+tiktoken==0.12.0
+transformers==5.14.1
+torch==2.13.0
+accelerate==1.14.0
+sentencepiece==0.2.2
+protobuf==7.35.1
+llmlingua==0.2.2
+headroom-ai[ml]==0.32.1
+simplemma==1.2.0
+stopwordsiso==0.7.1
+spacy==3.8.14        # + python -m spacy download xx_sent_ud_sm (XProvence)
+openai==2.33.0
+anthropic==0.97.0
+python-dotenv==1.2.2
+matplotlib==3.10.9

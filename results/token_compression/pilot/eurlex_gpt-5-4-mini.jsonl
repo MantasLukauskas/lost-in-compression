@@ -1,0 +1,720 @@
+{"celex_id":"32012R0900","lang":"EN","condition":"full","gold":[3,18,17],"achieved_rate":null,"orig_tokens":964,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32012R0900","lang":"EN","condition":"no_context","gold":[3,18,17],"achieved_rate":null,"orig_tokens":964,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0900","lang":"EN","condition":"llmlingua2","gold":[3,18,17],"achieved_rate":0.0352697095,"orig_tokens":964,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32012R0900","lang":"EN","condition":"truncation","gold":[3,18,17],"achieved_rate":0.0352697095,"orig_tokens":964,"pred":[11,15,17],"raw":"12, 16, 18"}
+{"celex_id":"32012R0900","lang":"EN","condition":"random","gold":[3,18,17],"achieved_rate":0.0352697095,"orig_tokens":964,"pred":[11,17],"raw":"12, 18"}
+{"celex_id":"32012R0998","lang":"EN","condition":"full","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":814,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R0998","lang":"EN","condition":"no_context","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":814,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32012R0998","lang":"EN","condition":"llmlingua2","gold":[5,8,6,18,15],"achieved_rate":0.0368550369,"orig_tokens":814,"pred":[5,6,10,11,18],"raw":"6, 7, 11, 12, 19"}
+{"celex_id":"32012R0998","lang":"EN","condition":"truncation","gold":[5,8,6,18,15],"achieved_rate":0.0368550369,"orig_tokens":814,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R0998","lang":"EN","condition":"random","gold":[5,8,6,18,15],"achieved_rate":0.0368550369,"orig_tokens":814,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1229","lang":"EN","condition":"full","gold":[7,3,8],"achieved_rate":null,"orig_tokens":992,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"EN","condition":"no_context","gold":[7,3,8],"achieved_rate":null,"orig_tokens":992,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"EN","condition":"llmlingua2","gold":[7,3,8],"achieved_rate":0.0393145161,"orig_tokens":992,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"EN","condition":"truncation","gold":[7,3,8],"achieved_rate":0.0393145161,"orig_tokens":992,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"EN","condition":"random","gold":[7,3,8],"achieved_rate":0.0393145161,"orig_tokens":992,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1243","lang":"EN","condition":"full","gold":[20,6],"achieved_rate":null,"orig_tokens":1890,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32012R1243","lang":"EN","condition":"no_context","gold":[20,6],"achieved_rate":null,"orig_tokens":1890,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1243","lang":"EN","condition":"llmlingua2","gold":[20,6],"achieved_rate":0.0444444444,"orig_tokens":1890,"pred":[6,10,11,15,18],"raw":"7, 11, 12, 16, 19"}
+{"celex_id":"32012R1243","lang":"EN","condition":"truncation","gold":[20,6],"achieved_rate":0.0444444444,"orig_tokens":1890,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"EN","condition":"random","gold":[20,6],"achieved_rate":0.0444444444,"orig_tokens":1890,"pred":[6,15],"raw":"7, 16"}
+{"celex_id":"32012R1247","lang":"EN","condition":"full","gold":[7,12,2],"achieved_rate":null,"orig_tokens":2247,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"EN","condition":"no_context","gold":[7,12,2],"achieved_rate":null,"orig_tokens":2247,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32012R1247","lang":"EN","condition":"llmlingua2","gold":[7,12,2],"achieved_rate":0.031152648,"orig_tokens":2247,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"EN","condition":"truncation","gold":[7,12,2],"achieved_rate":0.031152648,"orig_tokens":2247,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"EN","condition":"random","gold":[7,12,2],"achieved_rate":0.031152648,"orig_tokens":2247,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1259","lang":"EN","condition":"full","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":1334,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R1259","lang":"EN","condition":"no_context","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":1334,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32012R1259","lang":"EN","condition":"llmlingua2","gold":[18,15,5,6],"achieved_rate":0.0344827586,"orig_tokens":1334,"pred":[5,6,11,18],"raw":"6, 7, 12, 19"}
+{"celex_id":"32012R1259","lang":"EN","condition":"truncation","gold":[18,15,5,6],"achieved_rate":0.0344827586,"orig_tokens":1334,"pred":[5,6,11,15],"raw":"7, 6, 12, 16"}
+{"celex_id":"32012R1259","lang":"EN","condition":"random","gold":[18,15,5,6],"achieved_rate":0.0344827586,"orig_tokens":1334,"pred":[5,6,15],"raw":"6, 7, 16"}
+{"celex_id":"32013D0520","lang":"EN","condition":"full","gold":[3,5,6],"achieved_rate":null,"orig_tokens":946,"pred":[6,11,15,20],"raw":"12, 16, 7, 21"}
+{"celex_id":"32013D0520","lang":"EN","condition":"no_context","gold":[3,5,6],"achieved_rate":null,"orig_tokens":946,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013D0520","lang":"EN","condition":"llmlingua2","gold":[3,5,6],"achieved_rate":0.0539112051,"orig_tokens":946,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013D0520","lang":"EN","condition":"truncation","gold":[3,5,6],"achieved_rate":0.0539112051,"orig_tokens":946,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0520","lang":"EN","condition":"random","gold":[3,5,6],"achieved_rate":0.0539112051,"orig_tokens":946,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32013D0631","lang":"EN","condition":"full","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1159,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"EN","condition":"no_context","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1159,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013D0631","lang":"EN","condition":"llmlingua2","gold":[3,8,2,18],"achieved_rate":0.0353753236,"orig_tokens":1159,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"EN","condition":"truncation","gold":[3,8,2,18],"achieved_rate":0.0353753236,"orig_tokens":1159,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"EN","condition":"random","gold":[3,8,2,18],"achieved_rate":0.0353753236,"orig_tokens":1159,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"EN","condition":"full","gold":[0,17,6],"achieved_rate":null,"orig_tokens":2312,"pred":[6,11,15,16,17],"raw":"7, 12, 16, 17, 18"}
+{"celex_id":"32013R0056","lang":"EN","condition":"no_context","gold":[0,17,6],"achieved_rate":null,"orig_tokens":2312,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"EN","condition":"llmlingua2","gold":[0,17,6],"achieved_rate":0.0493079585,"orig_tokens":2312,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0056","lang":"EN","condition":"truncation","gold":[0,17,6],"achieved_rate":0.0493079585,"orig_tokens":2312,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0056","lang":"EN","condition":"random","gold":[0,17,6],"achieved_rate":0.0493079585,"orig_tokens":2312,"pred":[11,15,17],"raw":"12, 16, 18"}
+{"celex_id":"32013R0114","lang":"EN","condition":"full","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":2474,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"EN","condition":"no_context","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":2474,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0114","lang":"EN","condition":"llmlingua2","gold":[1,4,20,8,15],"achieved_rate":0.0379951496,"orig_tokens":2474,"pred":[8,11,14,15,19,20],"raw":"9, 12, 15, 16, 20, 21"}
+{"celex_id":"32013R0114","lang":"EN","condition":"truncation","gold":[1,4,20,8,15],"achieved_rate":0.0379951496,"orig_tokens":2474,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"EN","condition":"random","gold":[1,4,20,8,15],"achieved_rate":0.0379951496,"orig_tokens":2474,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"EN","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1083,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"EN","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1083,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0201","lang":"EN","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0369344414,"orig_tokens":1083,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0201","lang":"EN","condition":"truncation","gold":[3,6],"achieved_rate":0.0369344414,"orig_tokens":1083,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0201","lang":"EN","condition":"random","gold":[3,6],"achieved_rate":0.0369344414,"orig_tokens":1083,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0368","lang":"EN","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1990,"pred":[6,11,15,16,20],"raw":"7, 12, 16, 17, 21"}
+{"celex_id":"32013R0368","lang":"EN","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1990,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0368","lang":"EN","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0457286432,"orig_tokens":1990,"pred":[6,11,16,20],"raw":"7, 12, 17, 21"}
+{"celex_id":"32013R0368","lang":"EN","condition":"truncation","gold":[3,6],"achieved_rate":0.0457286432,"orig_tokens":1990,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0368","lang":"EN","condition":"random","gold":[3,6],"achieved_rate":0.0457286432,"orig_tokens":1990,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0545","lang":"EN","condition":"full","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1206,"pred":[11,15,16,17],"raw":"18, 12, 17, 16"}
+{"celex_id":"32013R0545","lang":"EN","condition":"no_context","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1206,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0545","lang":"EN","condition":"llmlingua2","gold":[0,3,17],"achieved_rate":0.0431177446,"orig_tokens":1206,"pred":[17,20],"raw":"18, 21"}
+{"celex_id":"32013R0545","lang":"EN","condition":"truncation","gold":[0,3,17],"achieved_rate":0.0431177446,"orig_tokens":1206,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32013R0545","lang":"EN","condition":"random","gold":[0,3,17],"achieved_rate":0.0431177446,"orig_tokens":1206,"pred":[11,17],"raw":"18, 12"}
+{"celex_id":"32013R0855","lang":"EN","condition":"full","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1191,"pred":[6,11,13,15],"raw":"7, 12, 14, 16"}
+{"celex_id":"32013R0855","lang":"EN","condition":"no_context","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1191,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0855","lang":"EN","condition":"llmlingua2","gold":[8,18,6,20],"achieved_rate":0.0361041142,"orig_tokens":1191,"pred":[6,11,18],"raw":"7, 12, 19"}
+{"celex_id":"32013R0855","lang":"EN","condition":"truncation","gold":[8,18,6,20],"achieved_rate":0.0361041142,"orig_tokens":1191,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0855","lang":"EN","condition":"random","gold":[8,18,6,20],"achieved_rate":0.0361041142,"orig_tokens":1191,"pred":[6,20],"raw":"7, 21"}
+{"celex_id":"32014D0395","lang":"EN","condition":"full","gold":[3,1,6],"achieved_rate":null,"orig_tokens":1631,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32014D0395","lang":"EN","condition":"no_context","gold":[3,1,6],"achieved_rate":null,"orig_tokens":1631,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32014D0395","lang":"EN","condition":"llmlingua2","gold":[3,1,6],"achieved_rate":0.0459840589,"orig_tokens":1631,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"EN","condition":"truncation","gold":[3,1,6],"achieved_rate":0.0459840589,"orig_tokens":1631,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"EN","condition":"random","gold":[3,1,6],"achieved_rate":0.0459840589,"orig_tokens":1631,"pred":[7,10,11,15,20],"raw":"8, 11, 12, 16, 21"}
+{"celex_id":"32014D0658","lang":"EN","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":811,"pred":[5,10,11,13,15,18],"raw":"6, 11, 12, 14, 16, 19"}
+{"celex_id":"32014D0658","lang":"EN","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":811,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0658","lang":"EN","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0271270037,"orig_tokens":811,"pred":[5,10,11,18],"raw":"6, 11, 12, 19"}
+{"celex_id":"32014D0658","lang":"EN","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0271270037,"orig_tokens":811,"pred":[5,10,11,13,15],"raw":"6, 11, 12, 14, 16"}
+{"celex_id":"32014D0658","lang":"EN","condition":"random","gold":[18,11,5],"achieved_rate":0.0271270037,"orig_tokens":811,"pred":[11],"raw":"12"}
+{"celex_id":"32014D0738","lang":"EN","condition":"full","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":983,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32014D0738","lang":"EN","condition":"no_context","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":983,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014D0738","lang":"EN","condition":"llmlingua2","gold":[12,7,14,20],"achieved_rate":0.0396744659,"orig_tokens":983,"pred":[1,10,11,20],"raw":"2, 11, 12, 21"}
+{"celex_id":"32014D0738","lang":"EN","condition":"truncation","gold":[12,7,14,20],"achieved_rate":0.0396744659,"orig_tokens":983,"pred":[11,15,20],"raw":"12, 21, 16"}
+{"celex_id":"32014D0738","lang":"EN","condition":"random","gold":[12,7,14,20],"achieved_rate":0.0396744659,"orig_tokens":983,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32014D0902","lang":"EN","condition":"full","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":1643,"pred":[4,8,11,15,19],"raw":"5, 12, 16, 20, 9"}
+{"celex_id":"32014D0902","lang":"EN","condition":"no_context","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":1643,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0902","lang":"EN","condition":"llmlingua2","gold":[4,11,19,8,18],"achieved_rate":0.0359099209,"orig_tokens":1643,"pred":[4,8,11,19],"raw":"5, 12, 20, 9"}
+{"celex_id":"32014D0902","lang":"EN","condition":"truncation","gold":[4,11,19,8,18],"achieved_rate":0.0359099209,"orig_tokens":1643,"pred":[2,4,8,11,15,19],"raw":"3, 5, 12, 16, 20, 9"}
+{"celex_id":"32014D0902","lang":"EN","condition":"random","gold":[4,11,19,8,18],"achieved_rate":0.0359099209,"orig_tokens":1643,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"EN","condition":"full","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1043,"pred":[3,6,11,15,17,19],"raw":"4, 7, 12, 16, 18, 20"}
+{"celex_id":"32014R0063","lang":"EN","condition":"no_context","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1043,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0063","lang":"EN","condition":"llmlingua2","gold":[3,17,5,6],"achieved_rate":0.0354745925,"orig_tokens":1043,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32014R0063","lang":"EN","condition":"truncation","gold":[3,17,5,6],"achieved_rate":0.0354745925,"orig_tokens":1043,"pred":[3,6,15,17,19],"raw":"4, 7, 18, 20, 16"}
+{"celex_id":"32014R0063","lang":"EN","condition":"random","gold":[3,17,5,6],"achieved_rate":0.0354745925,"orig_tokens":1043,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0704","lang":"EN","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1216,"pred":[11,15,17],"raw":"12, 18, 16"}
+{"celex_id":"32014R0704","lang":"EN","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1216,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0704","lang":"EN","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.046875,"orig_tokens":1216,"pred":[11,17],"raw":"18, 12"}
+{"celex_id":"32014R0704","lang":"EN","condition":"truncation","gold":[3,6],"achieved_rate":0.046875,"orig_tokens":1216,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32014R0704","lang":"EN","condition":"random","gold":[3,6],"achieved_rate":0.046875,"orig_tokens":1216,"pred":[6,11,15,17],"raw":"7, 12, 18, 16"}
+{"celex_id":"32014R0811","lang":"EN","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":838,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"EN","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":838,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0811","lang":"EN","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0489260143,"orig_tokens":838,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"EN","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0489260143,"orig_tokens":838,"pred":[5,10,11,15,19],"raw":"6, 11, 12, 16, 20"}
+{"celex_id":"32014R0811","lang":"EN","condition":"random","gold":[18,11,5],"achieved_rate":0.0489260143,"orig_tokens":838,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0817","lang":"EN","condition":"full","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":946,"pred":[3,6,11,15,17],"raw":"4, 7, 12, 16, 18"}
+{"celex_id":"32014R0817","lang":"EN","condition":"no_context","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":946,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0817","lang":"EN","condition":"llmlingua2","gold":[3,18,17,5],"achieved_rate":0.0359408034,"orig_tokens":946,"pred":[6,17,19],"raw":"7, 18, 20"}
+{"celex_id":"32014R0817","lang":"EN","condition":"truncation","gold":[3,18,17,5],"achieved_rate":0.0359408034,"orig_tokens":946,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0817","lang":"EN","condition":"random","gold":[3,18,17,5],"achieved_rate":0.0359408034,"orig_tokens":946,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"EN","condition":"full","gold":[3,17,18],"achieved_rate":null,"orig_tokens":2135,"pred":[3,6,11,15,17],"raw":"4, 7, 12, 16, 18"}
+{"celex_id":"32014R1166","lang":"EN","condition":"no_context","gold":[3,17,18],"achieved_rate":null,"orig_tokens":2135,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R1166","lang":"EN","condition":"llmlingua2","gold":[3,17,18],"achieved_rate":0.0360655738,"orig_tokens":2135,"pred":[3,6,17],"raw":"4, 7, 18"}
+{"celex_id":"32014R1166","lang":"EN","condition":"truncation","gold":[3,17,18],"achieved_rate":0.0360655738,"orig_tokens":2135,"pred":[3,5,6,11,15,17],"raw":"4, 6, 7, 12, 16, 18"}
+{"celex_id":"32014R1166","lang":"EN","condition":"random","gold":[3,17,18],"achieved_rate":0.0360655738,"orig_tokens":2135,"pred":[3,11,15,19],"raw":"4, 12, 16, 20"}
+{"celex_id":"32015D0072","lang":"EN","condition":"full","gold":[12,19,20],"achieved_rate":null,"orig_tokens":816,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32015D0072","lang":"EN","condition":"no_context","gold":[12,19,20],"achieved_rate":null,"orig_tokens":816,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32015D0072","lang":"EN","condition":"llmlingua2","gold":[12,19,20],"achieved_rate":0.0404411765,"orig_tokens":816,"pred":[18,20],"raw":"19, 21"}
+{"celex_id":"32015D0072","lang":"EN","condition":"truncation","gold":[12,19,20],"achieved_rate":0.0404411765,"orig_tokens":816,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32015D0072","lang":"EN","condition":"random","gold":[12,19,20],"achieved_rate":0.0404411765,"orig_tokens":816,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32012R0900","lang":"ET","condition":"full","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1316,"pred":[6,11,15,17,18],"raw":"7, 12, 16, 18, 19"}
+{"celex_id":"32012R0900","lang":"ET","condition":"no_context","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1316,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0900","lang":"ET","condition":"llmlingua2","gold":[3,18,17],"achieved_rate":0.0349544073,"orig_tokens":1316,"pred":[6,17],"raw":"7, 18"}
+{"celex_id":"32012R0900","lang":"ET","condition":"truncation","gold":[3,18,17],"achieved_rate":0.0349544073,"orig_tokens":1316,"pred":[6,11,15,17],"raw":"7, 18, 12, 16"}
+{"celex_id":"32012R0900","lang":"ET","condition":"random","gold":[3,18,17],"achieved_rate":0.0349544073,"orig_tokens":1316,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0998","lang":"ET","condition":"full","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1155,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R0998","lang":"ET","condition":"no_context","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1155,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32012R0998","lang":"ET","condition":"llmlingua2","gold":[5,8,6,18,15],"achieved_rate":0.0372294372,"orig_tokens":1155,"pred":[18],"raw":"19"}
+{"celex_id":"32012R0998","lang":"ET","condition":"truncation","gold":[5,8,6,18,15],"achieved_rate":0.0372294372,"orig_tokens":1155,"pred":[6,15,20],"raw":"7, 16, 21"}
+{"celex_id":"32012R0998","lang":"ET","condition":"random","gold":[5,8,6,18,15],"achieved_rate":0.0372294372,"orig_tokens":1155,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"ET","condition":"full","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1398,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"ET","condition":"no_context","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1398,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"ET","condition":"llmlingua2","gold":[7,3,8],"achieved_rate":0.0414878398,"orig_tokens":1398,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32012R1229","lang":"ET","condition":"truncation","gold":[7,3,8],"achieved_rate":0.0414878398,"orig_tokens":1398,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"ET","condition":"random","gold":[7,3,8],"achieved_rate":0.0414878398,"orig_tokens":1398,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1243","lang":"ET","condition":"full","gold":[20,6],"achieved_rate":null,"orig_tokens":2859,"pred":[6,10,11,15,20],"raw":"7, 11, 12, 16, 21"}
+{"celex_id":"32012R1243","lang":"ET","condition":"no_context","gold":[20,6],"achieved_rate":null,"orig_tokens":2859,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1243","lang":"ET","condition":"llmlingua2","gold":[20,6],"achieved_rate":0.0409233998,"orig_tokens":2859,"pred":[6,10,11,15,18],"raw":"7, 11, 12, 16, 19"}
+{"celex_id":"32012R1243","lang":"ET","condition":"truncation","gold":[20,6],"achieved_rate":0.0409233998,"orig_tokens":2859,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"ET","condition":"random","gold":[20,6],"achieved_rate":0.0409233998,"orig_tokens":2859,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1247","lang":"ET","condition":"full","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3522,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"ET","condition":"no_context","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3522,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1247","lang":"ET","condition":"llmlingua2","gold":[7,12,2],"achieved_rate":0.0283929585,"orig_tokens":3522,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"ET","condition":"truncation","gold":[7,12,2],"achieved_rate":0.0283929585,"orig_tokens":3522,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"ET","condition":"random","gold":[7,12,2],"achieved_rate":0.0283929585,"orig_tokens":3522,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1259","lang":"ET","condition":"full","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":1942,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R1259","lang":"ET","condition":"no_context","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":1942,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1259","lang":"ET","condition":"llmlingua2","gold":[18,15,5,6],"achieved_rate":0.0221421215,"orig_tokens":1942,"pred":[6,18],"raw":"7, 19"}
+{"celex_id":"32012R1259","lang":"ET","condition":"truncation","gold":[18,15,5,6],"achieved_rate":0.0221421215,"orig_tokens":1942,"pred":[6,15],"raw":"7, 16"}
+{"celex_id":"32012R1259","lang":"ET","condition":"random","gold":[18,15,5,6],"achieved_rate":0.0221421215,"orig_tokens":1942,"pred":[5,6,11],"raw":"7, 6, 12"}
+{"celex_id":"32013D0520","lang":"ET","condition":"full","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1384,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013D0520","lang":"ET","condition":"no_context","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1384,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013D0520","lang":"ET","condition":"llmlingua2","gold":[3,5,6],"achieved_rate":0.0484104046,"orig_tokens":1384,"pred":[6,11,15],"raw":"12, 7, 16"}
+{"celex_id":"32013D0520","lang":"ET","condition":"truncation","gold":[3,5,6],"achieved_rate":0.0484104046,"orig_tokens":1384,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0520","lang":"ET","condition":"random","gold":[3,5,6],"achieved_rate":0.0484104046,"orig_tokens":1384,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013D0631","lang":"ET","condition":"full","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1657,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"ET","condition":"no_context","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1657,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0631","lang":"ET","condition":"llmlingua2","gold":[3,8,2,18],"achieved_rate":0.0458660229,"orig_tokens":1657,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013D0631","lang":"ET","condition":"truncation","gold":[3,8,2,18],"achieved_rate":0.0458660229,"orig_tokens":1657,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013D0631","lang":"ET","condition":"random","gold":[3,8,2,18],"achieved_rate":0.0458660229,"orig_tokens":1657,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"ET","condition":"full","gold":[0,17,6],"achieved_rate":null,"orig_tokens":3611,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"ET","condition":"no_context","gold":[0,17,6],"achieved_rate":null,"orig_tokens":3611,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"ET","condition":"llmlingua2","gold":[0,17,6],"achieved_rate":0.0432013293,"orig_tokens":3611,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32013R0056","lang":"ET","condition":"truncation","gold":[0,17,6],"achieved_rate":0.0432013293,"orig_tokens":3611,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"ET","condition":"random","gold":[0,17,6],"achieved_rate":0.0432013293,"orig_tokens":3611,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0114","lang":"ET","condition":"full","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":3449,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"ET","condition":"no_context","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":3449,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0114","lang":"ET","condition":"llmlingua2","gold":[1,4,20,8,15],"achieved_rate":0.0379820238,"orig_tokens":3449,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32013R0114","lang":"ET","condition":"truncation","gold":[1,4,20,8,15],"achieved_rate":0.0379820238,"orig_tokens":3449,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"ET","condition":"random","gold":[1,4,20,8,15],"achieved_rate":0.0379820238,"orig_tokens":3449,"pred":[8,11,15],"raw":"12, 16, 9"}
+{"celex_id":"32013R0201","lang":"ET","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1396,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"ET","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1396,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0201","lang":"ET","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.032234957,"orig_tokens":1396,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0201","lang":"ET","condition":"truncation","gold":[3,6],"achieved_rate":0.032234957,"orig_tokens":1396,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0201","lang":"ET","condition":"random","gold":[3,6],"achieved_rate":0.032234957,"orig_tokens":1396,"pred":[17,20],"raw":"18, 21"}
+{"celex_id":"32013R0368","lang":"ET","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":2680,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0368","lang":"ET","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":2680,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0368","lang":"ET","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0447761194,"orig_tokens":2680,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0368","lang":"ET","condition":"truncation","gold":[3,6],"achieved_rate":0.0447761194,"orig_tokens":2680,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0368","lang":"ET","condition":"random","gold":[3,6],"achieved_rate":0.0447761194,"orig_tokens":2680,"pred":[6,20],"raw":"7, 21"}
+{"celex_id":"32013R0545","lang":"ET","condition":"full","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1602,"pred":[11,15,16,17],"raw":"18, 12, 16, 17"}
+{"celex_id":"32013R0545","lang":"ET","condition":"no_context","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1602,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0545","lang":"ET","condition":"llmlingua2","gold":[0,3,17],"achieved_rate":0.0424469413,"orig_tokens":1602,"pred":[11,17,20],"raw":"18, 12, 21"}
+{"celex_id":"32013R0545","lang":"ET","condition":"truncation","gold":[0,3,17],"achieved_rate":0.0424469413,"orig_tokens":1602,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32013R0545","lang":"ET","condition":"random","gold":[0,3,17],"achieved_rate":0.0424469413,"orig_tokens":1602,"pred":[6,17],"raw":"18, 7"}
+{"celex_id":"32013R0855","lang":"ET","condition":"full","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1697,"pred":[6,11,13,15,20],"raw":"7, 12, 14, 16, 21"}
+{"celex_id":"32013R0855","lang":"ET","condition":"no_context","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1697,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0855","lang":"ET","condition":"llmlingua2","gold":[8,18,6,20],"achieved_rate":0.0383028874,"orig_tokens":1697,"pred":[6,11],"raw":"7, 12"}
+{"celex_id":"32013R0855","lang":"ET","condition":"truncation","gold":[8,18,6,20],"achieved_rate":0.0383028874,"orig_tokens":1697,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0855","lang":"ET","condition":"random","gold":[8,18,6,20],"achieved_rate":0.0383028874,"orig_tokens":1697,"pred":[6,13,15],"raw":"7, 14, 16"}
+{"celex_id":"32014D0395","lang":"ET","condition":"full","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2309,"pred":[11,15,20],"raw":"12, 21, 16"}
+{"celex_id":"32014D0395","lang":"ET","condition":"no_context","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2309,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0395","lang":"ET","condition":"llmlingua2","gold":[3,1,6],"achieved_rate":0.0428757038,"orig_tokens":2309,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"ET","condition":"truncation","gold":[3,1,6],"achieved_rate":0.0428757038,"orig_tokens":2309,"pred":[1,11,20],"raw":"2, 12, 21"}
+{"celex_id":"32014D0395","lang":"ET","condition":"random","gold":[3,1,6],"achieved_rate":0.0428757038,"orig_tokens":2309,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0658","lang":"ET","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1250,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"ET","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1250,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0658","lang":"ET","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0336,"orig_tokens":1250,"pred":[5,10,18],"raw":"6, 11, 19"}
+{"celex_id":"32014D0658","lang":"ET","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0336,"orig_tokens":1250,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"ET","condition":"random","gold":[18,11,5],"achieved_rate":0.0336,"orig_tokens":1250,"pred":[5,10,15],"raw":"6, 11, 16"}
+{"celex_id":"32014D0738","lang":"ET","condition":"full","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1427,"pred":[1,11,14,15,20],"raw":"2, 12, 15, 16, 21"}
+{"celex_id":"32014D0738","lang":"ET","condition":"no_context","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1427,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32014D0738","lang":"ET","condition":"llmlingua2","gold":[12,7,14,20],"achieved_rate":0.0448493343,"orig_tokens":1427,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32014D0738","lang":"ET","condition":"truncation","gold":[12,7,14,20],"achieved_rate":0.0448493343,"orig_tokens":1427,"pred":[1,7,11,20],"raw":"2, 8, 12, 21"}
+{"celex_id":"32014D0738","lang":"ET","condition":"random","gold":[12,7,14,20],"achieved_rate":0.0448493343,"orig_tokens":1427,"pred":[7,11,14],"raw":"8, 15, 12"}
+{"celex_id":"32014D0902","lang":"ET","condition":"full","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2193,"pred":[4,8,11,15,19],"raw":"5, 12, 16, 20, 9"}
+{"celex_id":"32014D0902","lang":"ET","condition":"no_context","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2193,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0902","lang":"ET","condition":"llmlingua2","gold":[4,11,19,8,18],"achieved_rate":0.0355677155,"orig_tokens":2193,"pred":[2,11,18,19],"raw":"3, 12, 20, 19"}
+{"celex_id":"32014D0902","lang":"ET","condition":"truncation","gold":[4,11,19,8,18],"achieved_rate":0.0355677155,"orig_tokens":2193,"pred":[2,4,11,15,19],"raw":"3, 5, 12, 20, 16"}
+{"celex_id":"32014D0902","lang":"ET","condition":"random","gold":[4,11,19,8,18],"achieved_rate":0.0355677155,"orig_tokens":2193,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"ET","condition":"full","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1335,"pred":[3,6,15,17],"raw":"4, 7, 16, 18"}
+{"celex_id":"32014R0063","lang":"ET","condition":"no_context","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1335,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"ET","condition":"llmlingua2","gold":[3,17,5,6],"achieved_rate":0.0352059925,"orig_tokens":1335,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"ET","condition":"truncation","gold":[3,17,5,6],"achieved_rate":0.0352059925,"orig_tokens":1335,"pred":[3,6,17],"raw":"4, 7, 18"}
+{"celex_id":"32014R0063","lang":"ET","condition":"random","gold":[3,17,5,6],"achieved_rate":0.0352059925,"orig_tokens":1335,"pred":[15,19],"raw":"20, 16"}
+{"celex_id":"32014R0704","lang":"ET","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1654,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32014R0704","lang":"ET","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1654,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0704","lang":"ET","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0465538089,"orig_tokens":1654,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32014R0704","lang":"ET","condition":"truncation","gold":[3,6],"achieved_rate":0.0465538089,"orig_tokens":1654,"pred":[6,15,17],"raw":"7, 18, 16"}
+{"celex_id":"32014R0704","lang":"ET","condition":"random","gold":[3,6],"achieved_rate":0.0465538089,"orig_tokens":1654,"pred":[6,11,15,17],"raw":"7, 12, 18, 16"}
+{"celex_id":"32014R0811","lang":"ET","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1319,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"ET","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1319,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0811","lang":"ET","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0485216073,"orig_tokens":1319,"pred":[10,11,15,18],"raw":"11, 12, 16, 19"}
+{"celex_id":"32014R0811","lang":"ET","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0485216073,"orig_tokens":1319,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"ET","condition":"random","gold":[18,11,5],"achieved_rate":0.0485216073,"orig_tokens":1319,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0817","lang":"ET","condition":"full","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1232,"pred":[3,6,15,17],"raw":"4, 7, 16, 18"}
+{"celex_id":"32014R0817","lang":"ET","condition":"no_context","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1232,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0817","lang":"ET","condition":"llmlingua2","gold":[3,18,17,5],"achieved_rate":0.0324675325,"orig_tokens":1232,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0817","lang":"ET","condition":"truncation","gold":[3,18,17,5],"achieved_rate":0.0324675325,"orig_tokens":1232,"pred":[6,11,15,17],"raw":"12, 16, 7, 18"}
+{"celex_id":"32014R0817","lang":"ET","condition":"random","gold":[3,18,17,5],"achieved_rate":0.0324675325,"orig_tokens":1232,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"ET","condition":"full","gold":[3,17,18],"achieved_rate":null,"orig_tokens":2769,"pred":[3,6,11,15,17],"raw":"4, 7, 12, 16, 18"}
+{"celex_id":"32014R1166","lang":"ET","condition":"no_context","gold":[3,17,18],"achieved_rate":null,"orig_tokens":2769,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R1166","lang":"ET","condition":"llmlingua2","gold":[3,17,18],"achieved_rate":0.0328638498,"orig_tokens":2769,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"ET","condition":"truncation","gold":[3,17,18],"achieved_rate":0.0328638498,"orig_tokens":2769,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R1166","lang":"ET","condition":"random","gold":[3,17,18],"achieved_rate":0.0328638498,"orig_tokens":2769,"pred":[3,6,11,15,17],"raw":"4, 7, 12, 16, 18"}
+{"celex_id":"32015D0072","lang":"ET","condition":"full","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1179,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32015D0072","lang":"ET","condition":"no_context","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1179,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32015D0072","lang":"ET","condition":"llmlingua2","gold":[12,19,20],"achieved_rate":0.0373197625,"orig_tokens":1179,"pred":[11,15,20],"raw":"21, 16, 12"}
+{"celex_id":"32015D0072","lang":"ET","condition":"truncation","gold":[12,19,20],"achieved_rate":0.0373197625,"orig_tokens":1179,"pred":[15,18,20],"raw":"21, 19, 16"}
+{"celex_id":"32015D0072","lang":"ET","condition":"random","gold":[12,19,20],"achieved_rate":0.0373197625,"orig_tokens":1179,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32012R0900","lang":"FI","condition":"full","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1359,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32012R0900","lang":"FI","condition":"no_context","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1359,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0900","lang":"FI","condition":"llmlingua2","gold":[3,18,17],"achieved_rate":0.0331125828,"orig_tokens":1359,"pred":[11,17],"raw":"12, 18"}
+{"celex_id":"32012R0900","lang":"FI","condition":"truncation","gold":[3,18,17],"achieved_rate":0.0331125828,"orig_tokens":1359,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0900","lang":"FI","condition":"random","gold":[3,18,17],"achieved_rate":0.0331125828,"orig_tokens":1359,"pred":[11,15,18],"raw":"12, 16, 19"}
+{"celex_id":"32012R0998","lang":"FI","condition":"full","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1172,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R0998","lang":"FI","condition":"no_context","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1172,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0998","lang":"FI","condition":"llmlingua2","gold":[5,8,6,18,15],"achieved_rate":0.0366894198,"orig_tokens":1172,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0998","lang":"FI","condition":"truncation","gold":[5,8,6,18,15],"achieved_rate":0.0366894198,"orig_tokens":1172,"pred":[5,11,15,19],"raw":"6, 12, 16, 20"}
+{"celex_id":"32012R0998","lang":"FI","condition":"random","gold":[5,8,6,18,15],"achieved_rate":0.0366894198,"orig_tokens":1172,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"FI","condition":"full","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1566,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"FI","condition":"no_context","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1566,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"FI","condition":"llmlingua2","gold":[7,3,8],"achieved_rate":0.0453384419,"orig_tokens":1566,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"FI","condition":"truncation","gold":[7,3,8],"achieved_rate":0.0453384419,"orig_tokens":1566,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"FI","condition":"random","gold":[7,3,8],"achieved_rate":0.0453384419,"orig_tokens":1566,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1243","lang":"FI","condition":"full","gold":[20,6],"achieved_rate":null,"orig_tokens":2918,"pred":[6,10,11,15,20],"raw":"7, 11, 12, 16, 21"}
+{"celex_id":"32012R1243","lang":"FI","condition":"no_context","gold":[20,6],"achieved_rate":null,"orig_tokens":2918,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1243","lang":"FI","condition":"llmlingua2","gold":[20,6],"achieved_rate":0.0418094585,"orig_tokens":2918,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32012R1243","lang":"FI","condition":"truncation","gold":[20,6],"achieved_rate":0.0418094585,"orig_tokens":2918,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"FI","condition":"random","gold":[20,6],"achieved_rate":0.0418094585,"orig_tokens":2918,"pred":[6,20],"raw":"7, 21"}
+{"celex_id":"32012R1247","lang":"FI","condition":"full","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3784,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"FI","condition":"no_context","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3784,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1247","lang":"FI","condition":"llmlingua2","gold":[7,12,2],"achieved_rate":0.0303911205,"orig_tokens":3784,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"FI","condition":"truncation","gold":[7,12,2],"achieved_rate":0.0303911205,"orig_tokens":3784,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"FI","condition":"random","gold":[7,12,2],"achieved_rate":0.0303911205,"orig_tokens":3784,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1259","lang":"FI","condition":"full","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2021,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R1259","lang":"FI","condition":"no_context","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2021,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32012R1259","lang":"FI","condition":"llmlingua2","gold":[18,15,5,6],"achieved_rate":0.023255814,"orig_tokens":2021,"pred":[5,11,15],"raw":"6, 12, 16"}
+{"celex_id":"32012R1259","lang":"FI","condition":"truncation","gold":[18,15,5,6],"achieved_rate":0.023255814,"orig_tokens":2021,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R1259","lang":"FI","condition":"random","gold":[18,15,5,6],"achieved_rate":0.023255814,"orig_tokens":2021,"pred":[5,6,15],"raw":"6, 7, 16"}
+{"celex_id":"32013D0520","lang":"FI","condition":"full","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1499,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013D0520","lang":"FI","condition":"no_context","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1499,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013D0520","lang":"FI","condition":"llmlingua2","gold":[3,5,6],"achieved_rate":0.0466977985,"orig_tokens":1499,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013D0520","lang":"FI","condition":"truncation","gold":[3,5,6],"achieved_rate":0.0466977985,"orig_tokens":1499,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0520","lang":"FI","condition":"random","gold":[3,5,6],"achieved_rate":0.0466977985,"orig_tokens":1499,"pred":[11,15,17],"raw":"12, 16, 18"}
+{"celex_id":"32013D0631","lang":"FI","condition":"full","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1719,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"FI","condition":"no_context","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1719,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013D0631","lang":"FI","condition":"llmlingua2","gold":[3,8,2,18],"achieved_rate":0.0418848168,"orig_tokens":1719,"pred":[11,15,18],"raw":"12, 16, 19"}
+{"celex_id":"32013D0631","lang":"FI","condition":"truncation","gold":[3,8,2,18],"achieved_rate":0.0418848168,"orig_tokens":1719,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013D0631","lang":"FI","condition":"random","gold":[3,8,2,18],"achieved_rate":0.0418848168,"orig_tokens":1719,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013R0056","lang":"FI","condition":"full","gold":[0,17,6],"achieved_rate":null,"orig_tokens":3745,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"FI","condition":"no_context","gold":[0,17,6],"achieved_rate":null,"orig_tokens":3745,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"FI","condition":"llmlingua2","gold":[0,17,6],"achieved_rate":0.0451268358,"orig_tokens":3745,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"FI","condition":"truncation","gold":[0,17,6],"achieved_rate":0.0451268358,"orig_tokens":3745,"pred":[6,11,15,17],"raw":"7, 12, 18, 16"}
+{"celex_id":"32013R0056","lang":"FI","condition":"random","gold":[0,17,6],"achieved_rate":0.0451268358,"orig_tokens":3745,"pred":[6,11,15,17],"raw":"7, 12, 18, 16"}
+{"celex_id":"32013R0114","lang":"FI","condition":"full","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":3945,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"FI","condition":"no_context","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":3945,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0114","lang":"FI","condition":"llmlingua2","gold":[1,4,20,8,15],"achieved_rate":0.0359949303,"orig_tokens":3945,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32013R0114","lang":"FI","condition":"truncation","gold":[1,4,20,8,15],"achieved_rate":0.0359949303,"orig_tokens":3945,"pred":[8,11,15,20],"raw":"9, 12, 21, 16"}
+{"celex_id":"32013R0114","lang":"FI","condition":"random","gold":[1,4,20,8,15],"achieved_rate":0.0359949303,"orig_tokens":3945,"pred":[8,10,11,15,20],"raw":"9, 11, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"FI","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1572,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"FI","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1572,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013R0201","lang":"FI","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0394402036,"orig_tokens":1572,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0201","lang":"FI","condition":"truncation","gold":[3,6],"achieved_rate":0.0394402036,"orig_tokens":1572,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0201","lang":"FI","condition":"random","gold":[3,6],"achieved_rate":0.0394402036,"orig_tokens":1572,"pred":[6,15,17,20],"raw":"7, 18, 21, 16"}
+{"celex_id":"32013R0368","lang":"FI","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":2841,"pred":[6,11,15,16,20],"raw":"7, 12, 16, 17, 21"}
+{"celex_id":"32013R0368","lang":"FI","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":2841,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013R0368","lang":"FI","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0450545583,"orig_tokens":2841,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0368","lang":"FI","condition":"truncation","gold":[3,6],"achieved_rate":0.0450545583,"orig_tokens":2841,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0368","lang":"FI","condition":"random","gold":[3,6],"achieved_rate":0.0450545583,"orig_tokens":2841,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32013R0545","lang":"FI","condition":"full","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1654,"pred":[11,15,17],"raw":"12, 16, 18"}
+{"celex_id":"32013R0545","lang":"FI","condition":"no_context","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1654,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0545","lang":"FI","condition":"llmlingua2","gold":[0,3,17],"achieved_rate":0.0441354293,"orig_tokens":1654,"pred":[11],"raw":"12"}
+{"celex_id":"32013R0545","lang":"FI","condition":"truncation","gold":[0,3,17],"achieved_rate":0.0441354293,"orig_tokens":1654,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32013R0545","lang":"FI","condition":"random","gold":[0,3,17],"achieved_rate":0.0441354293,"orig_tokens":1654,"pred":[11,17],"raw":"12, 18"}
+{"celex_id":"32013R0855","lang":"FI","condition":"full","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1888,"pred":[6,11,13,15,20],"raw":"7, 12, 14, 16, 21"}
+{"celex_id":"32013R0855","lang":"FI","condition":"no_context","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1888,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0855","lang":"FI","condition":"llmlingua2","gold":[8,18,6,20],"achieved_rate":0.0413135593,"orig_tokens":1888,"pred":[6],"raw":"7"}
+{"celex_id":"32013R0855","lang":"FI","condition":"truncation","gold":[8,18,6,20],"achieved_rate":0.0413135593,"orig_tokens":1888,"pred":[6,11,15,18],"raw":"7, 12, 16, 19"}
+{"celex_id":"32013R0855","lang":"FI","condition":"random","gold":[8,18,6,20],"achieved_rate":0.0413135593,"orig_tokens":1888,"pred":[6,13,15],"raw":"7, 14, 16"}
+{"celex_id":"32014D0395","lang":"FI","condition":"full","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2425,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"FI","condition":"no_context","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2425,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0395","lang":"FI","condition":"llmlingua2","gold":[3,1,6],"achieved_rate":0.0507216495,"orig_tokens":2425,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"FI","condition":"truncation","gold":[3,1,6],"achieved_rate":0.0507216495,"orig_tokens":2425,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"FI","condition":"random","gold":[3,1,6],"achieved_rate":0.0507216495,"orig_tokens":2425,"pred":[11,15,20],"raw":"12, 21, 16"}
+{"celex_id":"32014D0658","lang":"FI","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1359,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"FI","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1359,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0658","lang":"FI","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0353200883,"orig_tokens":1359,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"FI","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0353200883,"orig_tokens":1359,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"FI","condition":"random","gold":[18,11,5],"achieved_rate":0.0353200883,"orig_tokens":1359,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0738","lang":"FI","condition":"full","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1565,"pred":[1,11,14,20],"raw":"2, 12, 15, 21"}
+{"celex_id":"32014D0738","lang":"FI","condition":"no_context","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1565,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0738","lang":"FI","condition":"llmlingua2","gold":[12,7,14,20],"achieved_rate":0.0428115016,"orig_tokens":1565,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0738","lang":"FI","condition":"truncation","gold":[12,7,14,20],"achieved_rate":0.0428115016,"orig_tokens":1565,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32014D0738","lang":"FI","condition":"random","gold":[12,7,14,20],"achieved_rate":0.0428115016,"orig_tokens":1565,"pred":[7,11,14,20],"raw":"8, 12, 15, 21"}
+{"celex_id":"32014D0902","lang":"FI","condition":"full","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2527,"pred":[2,4,8,10,11,15,19],"raw":"3, 5, 11, 12, 16, 20, 9"}
+{"celex_id":"32014D0902","lang":"FI","condition":"no_context","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2527,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0902","lang":"FI","condition":"llmlingua2","gold":[4,11,19,8,18],"achieved_rate":0.0340324495,"orig_tokens":2527,"pred":[2,4,8,11,19],"raw":"3, 5, 9, 12, 20"}
+{"celex_id":"32014D0902","lang":"FI","condition":"truncation","gold":[4,11,19,8,18],"achieved_rate":0.0340324495,"orig_tokens":2527,"pred":[2,4,8,11,19],"raw":"3, 5, 12, 20, 9"}
+{"celex_id":"32014D0902","lang":"FI","condition":"random","gold":[4,11,19,8,18],"achieved_rate":0.0340324495,"orig_tokens":2527,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"FI","condition":"full","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1404,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0063","lang":"FI","condition":"no_context","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1404,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"FI","condition":"llmlingua2","gold":[3,17,5,6],"achieved_rate":0.0391737892,"orig_tokens":1404,"pred":[6,15,17],"raw":"7, 18, 16"}
+{"celex_id":"32014R0063","lang":"FI","condition":"truncation","gold":[3,17,5,6],"achieved_rate":0.0391737892,"orig_tokens":1404,"pred":[3,6,17],"raw":"4, 7, 18"}
+{"celex_id":"32014R0063","lang":"FI","condition":"random","gold":[3,17,5,6],"achieved_rate":0.0391737892,"orig_tokens":1404,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0704","lang":"FI","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1775,"pred":[11,15,17],"raw":"12, 16, 18"}
+{"celex_id":"32014R0704","lang":"FI","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1775,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0704","lang":"FI","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0473239437,"orig_tokens":1775,"pred":[11,17],"raw":"12, 18"}
+{"celex_id":"32014R0704","lang":"FI","condition":"truncation","gold":[3,6],"achieved_rate":0.0473239437,"orig_tokens":1775,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32014R0704","lang":"FI","condition":"random","gold":[3,6],"achieved_rate":0.0473239437,"orig_tokens":1775,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32014R0811","lang":"FI","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1481,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"FI","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1481,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0811","lang":"FI","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.043889264,"orig_tokens":1481,"pred":[5,10,11,15,18],"raw":"6, 11, 12, 16, 19"}
+{"celex_id":"32014R0811","lang":"FI","condition":"truncation","gold":[18,11,5],"achieved_rate":0.043889264,"orig_tokens":1481,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"FI","condition":"random","gold":[18,11,5],"achieved_rate":0.043889264,"orig_tokens":1481,"pred":[11,13,15],"raw":"12, 16, 14"}
+{"celex_id":"32014R0817","lang":"FI","condition":"full","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1286,"pred":[3,6,11,15,19],"raw":"4, 7, 12, 16, 20"}
+{"celex_id":"32014R0817","lang":"FI","condition":"no_context","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1286,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0817","lang":"FI","condition":"llmlingua2","gold":[3,18,17,5],"achieved_rate":0.0419906687,"orig_tokens":1286,"pred":[3,6,11,19],"raw":"4, 7, 12, 20"}
+{"celex_id":"32014R0817","lang":"FI","condition":"truncation","gold":[3,18,17,5],"achieved_rate":0.0419906687,"orig_tokens":1286,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0817","lang":"FI","condition":"random","gold":[3,18,17,5],"achieved_rate":0.0419906687,"orig_tokens":1286,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32014R1166","lang":"FI","condition":"full","gold":[3,17,18],"achieved_rate":null,"orig_tokens":2977,"pred":[3,6,11,15,17,19],"raw":"4, 7, 12, 16, 18, 20"}
+{"celex_id":"32014R1166","lang":"FI","condition":"no_context","gold":[3,17,18],"achieved_rate":null,"orig_tokens":2977,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R1166","lang":"FI","condition":"llmlingua2","gold":[3,17,18],"achieved_rate":0.0372858582,"orig_tokens":2977,"pred":[11,17],"raw":"12, 18"}
+{"celex_id":"32014R1166","lang":"FI","condition":"truncation","gold":[3,17,18],"achieved_rate":0.0372858582,"orig_tokens":2977,"pred":[3,6,17],"raw":"4, 7, 18"}
+{"celex_id":"32014R1166","lang":"FI","condition":"random","gold":[3,17,18],"achieved_rate":0.0372858582,"orig_tokens":2977,"pred":[3,5,6,11,15,17],"raw":"4, 6, 7, 12, 16, 18"}
+{"celex_id":"32015D0072","lang":"FI","condition":"full","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1294,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32015D0072","lang":"FI","condition":"no_context","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1294,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32015D0072","lang":"FI","condition":"llmlingua2","gold":[12,19,20],"achieved_rate":0.0409582689,"orig_tokens":1294,"pred":[11,15,20],"raw":"21, 12, 16"}
+{"celex_id":"32015D0072","lang":"FI","condition":"truncation","gold":[12,19,20],"achieved_rate":0.0409582689,"orig_tokens":1294,"pred":[18,20],"raw":"19, 21"}
+{"celex_id":"32015D0072","lang":"FI","condition":"random","gold":[12,19,20],"achieved_rate":0.0409582689,"orig_tokens":1294,"pred":[11,15,20],"raw":"21, 12, 16"}
+{"celex_id":"32012R0900","lang":"LT","condition":"full","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1412,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32012R0900","lang":"LT","condition":"no_context","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1412,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32012R0900","lang":"LT","condition":"llmlingua2","gold":[3,18,17],"achieved_rate":0.0368271955,"orig_tokens":1412,"pred":[11,15,18],"raw":"12, 16, 19"}
+{"celex_id":"32012R0900","lang":"LT","condition":"truncation","gold":[3,18,17],"achieved_rate":0.0368271955,"orig_tokens":1412,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32012R0900","lang":"LT","condition":"random","gold":[3,18,17],"achieved_rate":0.0368271955,"orig_tokens":1412,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0998","lang":"LT","condition":"full","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1198,"pred":[5,6,11,15],"raw":"7, 6, 12, 16"}
+{"celex_id":"32012R0998","lang":"LT","condition":"no_context","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1198,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0998","lang":"LT","condition":"llmlingua2","gold":[5,8,6,18,15],"achieved_rate":0.0358931553,"orig_tokens":1198,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32012R0998","lang":"LT","condition":"truncation","gold":[5,8,6,18,15],"achieved_rate":0.0358931553,"orig_tokens":1198,"pred":[5,11,13,15],"raw":"6, 12, 14, 16"}
+{"celex_id":"32012R0998","lang":"LT","condition":"random","gold":[5,8,6,18,15],"achieved_rate":0.0358931553,"orig_tokens":1198,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"LT","condition":"full","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1580,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"LT","condition":"no_context","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1580,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"LT","condition":"llmlingua2","gold":[7,3,8],"achieved_rate":0.046835443,"orig_tokens":1580,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"LT","condition":"truncation","gold":[7,3,8],"achieved_rate":0.046835443,"orig_tokens":1580,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"LT","condition":"random","gold":[7,3,8],"achieved_rate":0.046835443,"orig_tokens":1580,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1243","lang":"LT","condition":"full","gold":[20,6],"achieved_rate":null,"orig_tokens":3155,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"LT","condition":"no_context","gold":[20,6],"achieved_rate":null,"orig_tokens":3155,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32012R1243","lang":"LT","condition":"llmlingua2","gold":[20,6],"achieved_rate":0.0415213946,"orig_tokens":3155,"pred":[6,10,11,15],"raw":"7, 11, 12, 16"}
+{"celex_id":"32012R1243","lang":"LT","condition":"truncation","gold":[20,6],"achieved_rate":0.0415213946,"orig_tokens":3155,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"LT","condition":"random","gold":[20,6],"achieved_rate":0.0415213946,"orig_tokens":3155,"pred":[6,16,20],"raw":"7, 17, 21"}
+{"celex_id":"32012R1247","lang":"LT","condition":"full","gold":[7,12,2],"achieved_rate":null,"orig_tokens":4145,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"LT","condition":"no_context","gold":[7,12,2],"achieved_rate":null,"orig_tokens":4145,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1247","lang":"LT","condition":"llmlingua2","gold":[7,12,2],"achieved_rate":0.0318455971,"orig_tokens":4145,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"LT","condition":"truncation","gold":[7,12,2],"achieved_rate":0.0318455971,"orig_tokens":4145,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"LT","condition":"random","gold":[7,12,2],"achieved_rate":0.0318455971,"orig_tokens":4145,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1259","lang":"LT","condition":"full","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2043,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R1259","lang":"LT","condition":"no_context","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2043,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32012R1259","lang":"LT","condition":"llmlingua2","gold":[18,15,5,6],"achieved_rate":0.0264317181,"orig_tokens":2043,"pred":[5,8,11],"raw":"6, 9, 12"}
+{"celex_id":"32012R1259","lang":"LT","condition":"truncation","gold":[18,15,5,6],"achieved_rate":0.0264317181,"orig_tokens":2043,"pred":[5,6,11,15],"raw":"7, 6, 12, 16"}
+{"celex_id":"32012R1259","lang":"LT","condition":"random","gold":[18,15,5,6],"achieved_rate":0.0264317181,"orig_tokens":2043,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013D0520","lang":"LT","condition":"full","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1518,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013D0520","lang":"LT","condition":"no_context","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1518,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0520","lang":"LT","condition":"llmlingua2","gold":[3,5,6],"achieved_rate":0.0421607378,"orig_tokens":1518,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013D0520","lang":"LT","condition":"truncation","gold":[3,5,6],"achieved_rate":0.0421607378,"orig_tokens":1518,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0520","lang":"LT","condition":"random","gold":[3,5,6],"achieved_rate":0.0421607378,"orig_tokens":1518,"pred":[11,18,20],"raw":"12, 19, 21"}
+{"celex_id":"32013D0631","lang":"LT","condition":"full","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1766,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"LT","condition":"no_context","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1766,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013D0631","lang":"LT","condition":"llmlingua2","gold":[3,8,2,18],"achieved_rate":0.0402038505,"orig_tokens":1766,"pred":[3,11,15],"raw":"4, 12, 16"}
+{"celex_id":"32013D0631","lang":"LT","condition":"truncation","gold":[3,8,2,18],"achieved_rate":0.0402038505,"orig_tokens":1766,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"LT","condition":"random","gold":[3,8,2,18],"achieved_rate":0.0402038505,"orig_tokens":1766,"pred":[8,15,19],"raw":"9, 16, 20"}
+{"celex_id":"32013R0056","lang":"LT","condition":"full","gold":[0,17,6],"achieved_rate":null,"orig_tokens":3926,"pred":[6,11,15,17,20],"raw":"7, 12, 16, 18, 21"}
+{"celex_id":"32013R0056","lang":"LT","condition":"no_context","gold":[0,17,6],"achieved_rate":null,"orig_tokens":3926,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"LT","condition":"llmlingua2","gold":[0,17,6],"achieved_rate":0.0415180846,"orig_tokens":3926,"pred":[11,17,20],"raw":"18, 21, 12"}
+{"celex_id":"32013R0056","lang":"LT","condition":"truncation","gold":[0,17,6],"achieved_rate":0.0415180846,"orig_tokens":3926,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"LT","condition":"random","gold":[0,17,6],"achieved_rate":0.0415180846,"orig_tokens":3926,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0114","lang":"LT","condition":"full","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":4657,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"LT","condition":"no_context","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":4657,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0114","lang":"LT","condition":"llmlingua2","gold":[1,4,20,8,15],"achieved_rate":0.0365041872,"orig_tokens":4657,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32013R0114","lang":"LT","condition":"truncation","gold":[1,4,20,8,15],"achieved_rate":0.0365041872,"orig_tokens":4657,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"LT","condition":"random","gold":[1,4,20,8,15],"achieved_rate":0.0365041872,"orig_tokens":4657,"pred":[8,11,14,15,20],"raw":"9, 12, 15, 16, 21"}
+{"celex_id":"32013R0201","lang":"LT","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1631,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"LT","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1631,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0201","lang":"LT","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0410790926,"orig_tokens":1631,"pred":[6,17,20],"raw":"7, 18, 21"}
+{"celex_id":"32013R0201","lang":"LT","condition":"truncation","gold":[3,6],"achieved_rate":0.0410790926,"orig_tokens":1631,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0201","lang":"LT","condition":"random","gold":[3,6],"achieved_rate":0.0410790926,"orig_tokens":1631,"pred":[6,20],"raw":"7, 21"}
+{"celex_id":"32013R0368","lang":"LT","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":3043,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0368","lang":"LT","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":3043,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0368","lang":"LT","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.042720999,"orig_tokens":3043,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0368","lang":"LT","condition":"truncation","gold":[3,6],"achieved_rate":0.042720999,"orig_tokens":3043,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0368","lang":"LT","condition":"random","gold":[3,6],"achieved_rate":0.042720999,"orig_tokens":3043,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0545","lang":"LT","condition":"full","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1691,"pred":[11,15,16,17],"raw":"12, 16, 17, 18"}
+{"celex_id":"32013R0545","lang":"LT","condition":"no_context","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1691,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013R0545","lang":"LT","condition":"llmlingua2","gold":[0,3,17],"achieved_rate":0.0479006505,"orig_tokens":1691,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0545","lang":"LT","condition":"truncation","gold":[0,3,17],"achieved_rate":0.0479006505,"orig_tokens":1691,"pred":[11,17],"raw":"12, 18"}
+{"celex_id":"32013R0545","lang":"LT","condition":"random","gold":[0,3,17],"achieved_rate":0.0479006505,"orig_tokens":1691,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32013R0855","lang":"LT","condition":"full","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1937,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0855","lang":"LT","condition":"no_context","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":1937,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013R0855","lang":"LT","condition":"llmlingua2","gold":[8,18,6,20],"achieved_rate":0.0392359319,"orig_tokens":1937,"pred":[6,13,15],"raw":"7, 14, 16"}
+{"celex_id":"32013R0855","lang":"LT","condition":"truncation","gold":[8,18,6,20],"achieved_rate":0.0392359319,"orig_tokens":1937,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013R0855","lang":"LT","condition":"random","gold":[8,18,6,20],"achieved_rate":0.0392359319,"orig_tokens":1937,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32014D0395","lang":"LT","condition":"full","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2541,"pred":[1,8,11,14,15,20],"raw":"12, 21, 2, 9, 15, 16"}
+{"celex_id":"32014D0395","lang":"LT","condition":"no_context","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2541,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0395","lang":"LT","condition":"llmlingua2","gold":[3,1,6],"achieved_rate":0.0417158599,"orig_tokens":2541,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"LT","condition":"truncation","gold":[3,1,6],"achieved_rate":0.0417158599,"orig_tokens":2541,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"LT","condition":"random","gold":[3,1,6],"achieved_rate":0.0417158599,"orig_tokens":2541,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32014D0658","lang":"LT","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1418,"pred":[5,10,11,13,15],"raw":"6, 11, 12, 14, 16"}
+{"celex_id":"32014D0658","lang":"LT","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1418,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0658","lang":"LT","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0366713681,"orig_tokens":1418,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"LT","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0366713681,"orig_tokens":1418,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"LT","condition":"random","gold":[18,11,5],"achieved_rate":0.0366713681,"orig_tokens":1418,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0738","lang":"LT","condition":"full","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1696,"pred":[11,14,15,20],"raw":"12, 15, 16, 21"}
+{"celex_id":"32014D0738","lang":"LT","condition":"no_context","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1696,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0738","lang":"LT","condition":"llmlingua2","gold":[12,7,14,20],"achieved_rate":0.0412735849,"orig_tokens":1696,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0738","lang":"LT","condition":"truncation","gold":[12,7,14,20],"achieved_rate":0.0412735849,"orig_tokens":1696,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0738","lang":"LT","condition":"random","gold":[12,7,14,20],"achieved_rate":0.0412735849,"orig_tokens":1696,"pred":[1,7,11,20],"raw":"2, 8, 12, 21"}
+{"celex_id":"32014D0902","lang":"LT","condition":"full","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2526,"pred":[4,11,15,19],"raw":"5, 12, 16, 20"}
+{"celex_id":"32014D0902","lang":"LT","condition":"no_context","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2526,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0902","lang":"LT","condition":"llmlingua2","gold":[4,11,19,8,18],"achieved_rate":0.0316706255,"orig_tokens":2526,"pred":[2,4,8,11,15,19],"raw":"3, 5, 9, 12, 20, 16"}
+{"celex_id":"32014D0902","lang":"LT","condition":"truncation","gold":[4,11,19,8,18],"achieved_rate":0.0316706255,"orig_tokens":2526,"pred":[2,4,8,11,15,19],"raw":"3, 5, 9, 12, 20, 16"}
+{"celex_id":"32014D0902","lang":"LT","condition":"random","gold":[4,11,19,8,18],"achieved_rate":0.0316706255,"orig_tokens":2526,"pred":[4,11,15,19],"raw":"5, 12, 16, 20"}
+{"celex_id":"32014R0063","lang":"LT","condition":"full","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1438,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0063","lang":"LT","condition":"no_context","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1438,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0063","lang":"LT","condition":"llmlingua2","gold":[3,17,5,6],"achieved_rate":0.0340751043,"orig_tokens":1438,"pred":[6,17],"raw":"7, 18"}
+{"celex_id":"32014R0063","lang":"LT","condition":"truncation","gold":[3,17,5,6],"achieved_rate":0.0340751043,"orig_tokens":1438,"pred":[3,6,17],"raw":"4, 7, 18"}
+{"celex_id":"32014R0063","lang":"LT","condition":"random","gold":[3,17,5,6],"achieved_rate":0.0340751043,"orig_tokens":1438,"pred":[6,17],"raw":"7, 18"}
+{"celex_id":"32014R0704","lang":"LT","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1823,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32014R0704","lang":"LT","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1823,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0704","lang":"LT","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.049917718,"orig_tokens":1823,"pred":[11,17],"raw":"18, 12"}
+{"celex_id":"32014R0704","lang":"LT","condition":"truncation","gold":[3,6],"achieved_rate":0.049917718,"orig_tokens":1823,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32014R0704","lang":"LT","condition":"random","gold":[3,6],"achieved_rate":0.049917718,"orig_tokens":1823,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32014R0811","lang":"LT","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1543,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"LT","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1543,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0811","lang":"LT","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0460142579,"orig_tokens":1543,"pred":[5,10,11,15,18],"raw":"6, 11, 12, 16, 19"}
+{"celex_id":"32014R0811","lang":"LT","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0460142579,"orig_tokens":1543,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"LT","condition":"random","gold":[18,11,5],"achieved_rate":0.0460142579,"orig_tokens":1543,"pred":[5,10,11,13,15],"raw":"6, 11, 12, 14, 16"}
+{"celex_id":"32014R0817","lang":"LT","condition":"full","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1341,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0817","lang":"LT","condition":"no_context","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1341,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0817","lang":"LT","condition":"llmlingua2","gold":[3,18,17,5],"achieved_rate":0.043251305,"orig_tokens":1341,"pred":[6,17],"raw":"7, 18"}
+{"celex_id":"32014R0817","lang":"LT","condition":"truncation","gold":[3,18,17,5],"achieved_rate":0.043251305,"orig_tokens":1341,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0817","lang":"LT","condition":"random","gold":[3,18,17,5],"achieved_rate":0.043251305,"orig_tokens":1341,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"LT","condition":"full","gold":[3,17,18],"achieved_rate":null,"orig_tokens":3290,"pred":[3,6,11,15,17,19],"raw":"4, 7, 12, 16, 18, 20"}
+{"celex_id":"32014R1166","lang":"LT","condition":"no_context","gold":[3,17,18],"achieved_rate":null,"orig_tokens":3290,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"LT","condition":"llmlingua2","gold":[3,17,18],"achieved_rate":0.0334346505,"orig_tokens":3290,"pred":[3,6,17],"raw":"4, 7, 18"}
+{"celex_id":"32014R1166","lang":"LT","condition":"truncation","gold":[3,17,18],"achieved_rate":0.0334346505,"orig_tokens":3290,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R1166","lang":"LT","condition":"random","gold":[3,17,18],"achieved_rate":0.0334346505,"orig_tokens":3290,"pred":[3,6,11,15],"raw":"4, 7, 12, 16"}
+{"celex_id":"32015D0072","lang":"LT","condition":"full","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1328,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32015D0072","lang":"LT","condition":"no_context","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1328,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32015D0072","lang":"LT","condition":"llmlingua2","gold":[12,19,20],"achieved_rate":0.0391566265,"orig_tokens":1328,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32015D0072","lang":"LT","condition":"truncation","gold":[12,19,20],"achieved_rate":0.0391566265,"orig_tokens":1328,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32015D0072","lang":"LT","condition":"random","gold":[12,19,20],"achieved_rate":0.0391566265,"orig_tokens":1328,"pred":[11,15,18,20],"raw":"21, 12, 16, 19"}
+{"celex_id":"32012R0900","lang":"LV","condition":"full","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1571,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32012R0900","lang":"LV","condition":"no_context","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1571,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0900","lang":"LV","condition":"llmlingua2","gold":[3,18,17],"achieved_rate":0.0337364736,"orig_tokens":1571,"pred":[6,11,17,18],"raw":"7, 12, 18, 19"}
+{"celex_id":"32012R0900","lang":"LV","condition":"truncation","gold":[3,18,17],"achieved_rate":0.0337364736,"orig_tokens":1571,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32012R0900","lang":"LV","condition":"random","gold":[3,18,17],"achieved_rate":0.0337364736,"orig_tokens":1571,"pred":[15,17,19],"raw":"18, 20, 16"}
+{"celex_id":"32012R0998","lang":"LV","condition":"full","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1267,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R0998","lang":"LV","condition":"no_context","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1267,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0998","lang":"LV","condition":"llmlingua2","gold":[5,8,6,18,15],"achieved_rate":0.0394632991,"orig_tokens":1267,"pred":[5,10,11,13,18],"raw":"6, 11, 12, 14, 19"}
+{"celex_id":"32012R0998","lang":"LV","condition":"truncation","gold":[5,8,6,18,15],"achieved_rate":0.0394632991,"orig_tokens":1267,"pred":[5,6,11,15],"raw":"7, 6, 12, 16"}
+{"celex_id":"32012R0998","lang":"LV","condition":"random","gold":[5,8,6,18,15],"achieved_rate":0.0394632991,"orig_tokens":1267,"pred":[5,6,11],"raw":"7, 6, 12"}
+{"celex_id":"32012R1229","lang":"LV","condition":"full","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1655,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"LV","condition":"no_context","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1655,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"LV","condition":"llmlingua2","gold":[7,3,8],"achieved_rate":0.0441087613,"orig_tokens":1655,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"LV","condition":"truncation","gold":[7,3,8],"achieved_rate":0.0441087613,"orig_tokens":1655,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"LV","condition":"random","gold":[7,3,8],"achieved_rate":0.0441087613,"orig_tokens":1655,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1243","lang":"LV","condition":"full","gold":[20,6],"achieved_rate":null,"orig_tokens":3160,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32012R1243","lang":"LV","condition":"no_context","gold":[20,6],"achieved_rate":null,"orig_tokens":3160,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1243","lang":"LV","condition":"llmlingua2","gold":[20,6],"achieved_rate":0.0376582278,"orig_tokens":3160,"pred":[6,11,15,18],"raw":"7, 12, 16, 19"}
+{"celex_id":"32012R1243","lang":"LV","condition":"truncation","gold":[20,6],"achieved_rate":0.0376582278,"orig_tokens":3160,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"LV","condition":"random","gold":[20,6],"achieved_rate":0.0376582278,"orig_tokens":3160,"pred":[6,11],"raw":"7, 12"}
+{"celex_id":"32012R1247","lang":"LV","condition":"full","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3989,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"LV","condition":"no_context","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3989,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1247","lang":"LV","condition":"llmlingua2","gold":[7,12,2],"achieved_rate":0.0308347957,"orig_tokens":3989,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1247","lang":"LV","condition":"truncation","gold":[7,12,2],"achieved_rate":0.0308347957,"orig_tokens":3989,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"LV","condition":"random","gold":[7,12,2],"achieved_rate":0.0308347957,"orig_tokens":3989,"pred":[11,15,19],"raw":"12, 16, 20"}
+{"celex_id":"32012R1259","lang":"LV","condition":"full","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2042,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R1259","lang":"LV","condition":"no_context","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2042,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1259","lang":"LV","condition":"llmlingua2","gold":[18,15,5,6],"achieved_rate":0.0244857982,"orig_tokens":2042,"pred":[5,6,11,15,18],"raw":"7, 6, 12, 16, 19"}
+{"celex_id":"32012R1259","lang":"LV","condition":"truncation","gold":[18,15,5,6],"achieved_rate":0.0244857982,"orig_tokens":2042,"pred":[5,6,11,15],"raw":"7, 6, 12, 16"}
+{"celex_id":"32012R1259","lang":"LV","condition":"random","gold":[18,15,5,6],"achieved_rate":0.0244857982,"orig_tokens":2042,"pred":[6,10,11,15],"raw":"7, 11, 12, 16"}
+{"celex_id":"32013D0520","lang":"LV","condition":"full","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1503,"pred":[6,11,15],"raw":"12, 16, 7"}
+{"celex_id":"32013D0520","lang":"LV","condition":"no_context","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1503,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013D0520","lang":"LV","condition":"llmlingua2","gold":[3,5,6],"achieved_rate":0.0472388556,"orig_tokens":1503,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013D0520","lang":"LV","condition":"truncation","gold":[3,5,6],"achieved_rate":0.0472388556,"orig_tokens":1503,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0520","lang":"LV","condition":"random","gold":[3,5,6],"achieved_rate":0.0472388556,"orig_tokens":1503,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013D0631","lang":"LV","condition":"full","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1864,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"LV","condition":"no_context","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1864,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0631","lang":"LV","condition":"llmlingua2","gold":[3,8,2,18],"achieved_rate":0.0402360515,"orig_tokens":1864,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013D0631","lang":"LV","condition":"truncation","gold":[3,8,2,18],"achieved_rate":0.0402360515,"orig_tokens":1864,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013D0631","lang":"LV","condition":"random","gold":[3,8,2,18],"achieved_rate":0.0402360515,"orig_tokens":1864,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013R0056","lang":"LV","condition":"full","gold":[0,17,6],"achieved_rate":null,"orig_tokens":4116,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"LV","condition":"no_context","gold":[0,17,6],"achieved_rate":null,"orig_tokens":4116,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0056","lang":"LV","condition":"llmlingua2","gold":[0,17,6],"achieved_rate":0.0417881438,"orig_tokens":4116,"pred":[6,11,17,20],"raw":"7, 18, 12, 21"}
+{"celex_id":"32013R0056","lang":"LV","condition":"truncation","gold":[0,17,6],"achieved_rate":0.0417881438,"orig_tokens":4116,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"LV","condition":"random","gold":[0,17,6],"achieved_rate":0.0417881438,"orig_tokens":4116,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32013R0114","lang":"LV","condition":"full","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":4208,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"LV","condition":"no_context","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":4208,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013R0114","lang":"LV","condition":"llmlingua2","gold":[1,4,20,8,15],"achieved_rate":0.0358840304,"orig_tokens":4208,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"LV","condition":"truncation","gold":[1,4,20,8,15],"achieved_rate":0.0358840304,"orig_tokens":4208,"pred":[8,11,15,20],"raw":"9, 12, 21, 16"}
+{"celex_id":"32013R0114","lang":"LV","condition":"random","gold":[1,4,20,8,15],"achieved_rate":0.0358840304,"orig_tokens":4208,"pred":[8,11,20],"raw":"9, 12, 21"}
+{"celex_id":"32013R0201","lang":"LV","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1658,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"LV","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1658,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013R0201","lang":"LV","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0355850422,"orig_tokens":1658,"pred":[6,17,20],"raw":"7, 18, 21"}
+{"celex_id":"32013R0201","lang":"LV","condition":"truncation","gold":[3,6],"achieved_rate":0.0355850422,"orig_tokens":1658,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32013R0201","lang":"LV","condition":"random","gold":[3,6],"achieved_rate":0.0355850422,"orig_tokens":1658,"pred":[6,20],"raw":"7, 21"}
+{"celex_id":"32013R0368","lang":"LV","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":3039,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0368","lang":"LV","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":3039,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0368","lang":"LV","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0450806186,"orig_tokens":3039,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0368","lang":"LV","condition":"truncation","gold":[3,6],"achieved_rate":0.0450806186,"orig_tokens":3039,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0368","lang":"LV","condition":"random","gold":[3,6],"achieved_rate":0.0450806186,"orig_tokens":3039,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0545","lang":"LV","condition":"full","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1798,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32013R0545","lang":"LV","condition":"no_context","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1798,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32013R0545","lang":"LV","condition":"llmlingua2","gold":[0,3,17],"achieved_rate":0.0472747497,"orig_tokens":1798,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32013R0545","lang":"LV","condition":"truncation","gold":[0,3,17],"achieved_rate":0.0472747497,"orig_tokens":1798,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32013R0545","lang":"LV","condition":"random","gold":[0,3,17],"achieved_rate":0.0472747497,"orig_tokens":1798,"pred":[11,17],"raw":"12, 18"}
+{"celex_id":"32013R0855","lang":"LV","condition":"full","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":2131,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013R0855","lang":"LV","condition":"no_context","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":2131,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0855","lang":"LV","condition":"llmlingua2","gold":[8,18,6,20],"achieved_rate":0.0398873768,"orig_tokens":2131,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013R0855","lang":"LV","condition":"truncation","gold":[8,18,6,20],"achieved_rate":0.0398873768,"orig_tokens":2131,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013R0855","lang":"LV","condition":"random","gold":[8,18,6,20],"achieved_rate":0.0398873768,"orig_tokens":2131,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32014D0395","lang":"LV","condition":"full","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2657,"pred":[7,11,20],"raw":"12, 21, 8"}
+{"celex_id":"32014D0395","lang":"LV","condition":"no_context","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2657,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0395","lang":"LV","condition":"llmlingua2","gold":[3,1,6],"achieved_rate":0.0414000753,"orig_tokens":2657,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"LV","condition":"truncation","gold":[3,1,6],"achieved_rate":0.0414000753,"orig_tokens":2657,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"LV","condition":"random","gold":[3,1,6],"achieved_rate":0.0414000753,"orig_tokens":2657,"pred":[11,14,15,20],"raw":"12, 15, 16, 21"}
+{"celex_id":"32014D0658","lang":"LV","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1395,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"LV","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1395,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0658","lang":"LV","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0329749104,"orig_tokens":1395,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"LV","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0329749104,"orig_tokens":1395,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0658","lang":"LV","condition":"random","gold":[18,11,5],"achieved_rate":0.0329749104,"orig_tokens":1395,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0738","lang":"LV","condition":"full","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1729,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32014D0738","lang":"LV","condition":"no_context","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1729,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014D0738","lang":"LV","condition":"llmlingua2","gold":[12,7,14,20],"achieved_rate":0.045112782,"orig_tokens":1729,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0738","lang":"LV","condition":"truncation","gold":[12,7,14,20],"achieved_rate":0.045112782,"orig_tokens":1729,"pred":[7,14,15,20],"raw":"8, 15, 21, 16"}
+{"celex_id":"32014D0738","lang":"LV","condition":"random","gold":[12,7,14,20],"achieved_rate":0.045112782,"orig_tokens":1729,"pred":[11,14,20],"raw":"12, 15, 21"}
+{"celex_id":"32014D0902","lang":"LV","condition":"full","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2582,"pred":[2,4,8,10,11,15,19],"raw":"3, 5, 11, 12, 16, 20, 9"}
+{"celex_id":"32014D0902","lang":"LV","condition":"no_context","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2582,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0902","lang":"LV","condition":"llmlingua2","gold":[4,11,19,8,18],"achieved_rate":0.0344694036,"orig_tokens":2582,"pred":[2,4,8,11,15,19],"raw":"3, 5, 9, 12, 20, 16"}
+{"celex_id":"32014D0902","lang":"LV","condition":"truncation","gold":[4,11,19,8,18],"achieved_rate":0.0344694036,"orig_tokens":2582,"pred":[2,4,8,11,15,19],"raw":"3, 5, 9, 12, 20, 16"}
+{"celex_id":"32014D0902","lang":"LV","condition":"random","gold":[4,11,19,8,18],"achieved_rate":0.0344694036,"orig_tokens":2582,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32014R0063","lang":"LV","condition":"full","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1476,"pred":[3,6,11,15,17],"raw":"4, 7, 16, 18, 12"}
+{"celex_id":"32014R0063","lang":"LV","condition":"no_context","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1476,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"LV","condition":"llmlingua2","gold":[3,17,5,6],"achieved_rate":0.0406504065,"orig_tokens":1476,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32014R0063","lang":"LV","condition":"truncation","gold":[3,17,5,6],"achieved_rate":0.0406504065,"orig_tokens":1476,"pred":[3,6,15,17,19],"raw":"4, 7, 18, 20, 16"}
+{"celex_id":"32014R0063","lang":"LV","condition":"random","gold":[3,17,5,6],"achieved_rate":0.0406504065,"orig_tokens":1476,"pred":[6,15,17],"raw":"7, 18, 16"}
+{"celex_id":"32014R0704","lang":"LV","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1947,"pred":[11,15,17],"raw":"12, 16, 18"}
+{"celex_id":"32014R0704","lang":"LV","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1947,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0704","lang":"LV","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0431432974,"orig_tokens":1947,"pred":[11,17],"raw":"18, 12"}
+{"celex_id":"32014R0704","lang":"LV","condition":"truncation","gold":[3,6],"achieved_rate":0.0431432974,"orig_tokens":1947,"pred":[6,11,15,17],"raw":"7, 12, 18, 16"}
+{"celex_id":"32014R0704","lang":"LV","condition":"random","gold":[3,6],"achieved_rate":0.0431432974,"orig_tokens":1947,"pred":[6,11,15,17],"raw":"7, 12, 18, 16"}
+{"celex_id":"32014R0811","lang":"LV","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1444,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"LV","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1444,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0811","lang":"LV","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0443213296,"orig_tokens":1444,"pred":[5,10,11,15,18],"raw":"6, 11, 12, 16, 19"}
+{"celex_id":"32014R0811","lang":"LV","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0443213296,"orig_tokens":1444,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"LV","condition":"random","gold":[18,11,5],"achieved_rate":0.0443213296,"orig_tokens":1444,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0817","lang":"LV","condition":"full","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1368,"pred":[3,6,11,15,17],"raw":"4, 7, 18, 12, 16"}
+{"celex_id":"32014R0817","lang":"LV","condition":"no_context","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1368,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0817","lang":"LV","condition":"llmlingua2","gold":[3,18,17,5],"achieved_rate":0.0402046784,"orig_tokens":1368,"pred":[6,17],"raw":"7, 18"}
+{"celex_id":"32014R0817","lang":"LV","condition":"truncation","gold":[3,18,17,5],"achieved_rate":0.0402046784,"orig_tokens":1368,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0817","lang":"LV","condition":"random","gold":[3,18,17,5],"achieved_rate":0.0402046784,"orig_tokens":1368,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"LV","condition":"full","gold":[3,17,18],"achieved_rate":null,"orig_tokens":3065,"pred":[3,6,11,15,17,19],"raw":"4, 7, 12, 16, 18, 20"}
+{"celex_id":"32014R1166","lang":"LV","condition":"no_context","gold":[3,17,18],"achieved_rate":null,"orig_tokens":3065,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"LV","condition":"llmlingua2","gold":[3,17,18],"achieved_rate":0.0339314845,"orig_tokens":3065,"pred":[6,17,19],"raw":"7, 18, 20"}
+{"celex_id":"32014R1166","lang":"LV","condition":"truncation","gold":[3,17,18],"achieved_rate":0.0339314845,"orig_tokens":3065,"pred":[3,6,11,15,17],"raw":"4, 7, 12, 16, 18"}
+{"celex_id":"32014R1166","lang":"LV","condition":"random","gold":[3,17,18],"achieved_rate":0.0339314845,"orig_tokens":3065,"pred":[3,5,11,15,17],"raw":"4, 6, 12, 16, 18"}
+{"celex_id":"32015D0072","lang":"LV","condition":"full","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1342,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32015D0072","lang":"LV","condition":"no_context","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1342,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32015D0072","lang":"LV","condition":"llmlingua2","gold":[12,19,20],"achieved_rate":0.0350223547,"orig_tokens":1342,"pred":[10,15,20],"raw":"21, 16, 11"}
+{"celex_id":"32015D0072","lang":"LV","condition":"truncation","gold":[12,19,20],"achieved_rate":0.0350223547,"orig_tokens":1342,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32015D0072","lang":"LV","condition":"random","gold":[12,19,20],"achieved_rate":0.0350223547,"orig_tokens":1342,"pred":[11,15,20],"raw":"21, 16, 12"}
+{"celex_id":"32012R0900","lang":"PL","condition":"full","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1488,"pred":[6,11,15,17],"raw":"12, 16, 18, 7"}
+{"celex_id":"32012R0900","lang":"PL","condition":"no_context","gold":[3,18,17],"achieved_rate":null,"orig_tokens":1488,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0900","lang":"PL","condition":"llmlingua2","gold":[3,18,17],"achieved_rate":0.0369623656,"orig_tokens":1488,"pred":[11,15,18],"raw":"12, 16, 19"}
+{"celex_id":"32012R0900","lang":"PL","condition":"truncation","gold":[3,18,17],"achieved_rate":0.0369623656,"orig_tokens":1488,"pred":[6,11,15,17,20],"raw":"7, 18, 21, 16, 12"}
+{"celex_id":"32012R0900","lang":"PL","condition":"random","gold":[3,18,17],"achieved_rate":0.0369623656,"orig_tokens":1488,"pred":[6,11,17],"raw":"7, 12, 18"}
+{"celex_id":"32012R0998","lang":"PL","condition":"full","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1318,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R0998","lang":"PL","condition":"no_context","gold":[5,8,6,18,15],"achieved_rate":null,"orig_tokens":1318,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R0998","lang":"PL","condition":"llmlingua2","gold":[5,8,6,18,15],"achieved_rate":0.0394537178,"orig_tokens":1318,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32012R0998","lang":"PL","condition":"truncation","gold":[5,8,6,18,15],"achieved_rate":0.0394537178,"orig_tokens":1318,"pred":[6,15],"raw":"7, 16"}
+{"celex_id":"32012R0998","lang":"PL","condition":"random","gold":[5,8,6,18,15],"achieved_rate":0.0394537178,"orig_tokens":1318,"pred":[10,11,15],"raw":"11, 12, 16"}
+{"celex_id":"32012R1229","lang":"PL","condition":"full","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1547,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"PL","condition":"no_context","gold":[7,3,8],"achieved_rate":null,"orig_tokens":1547,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1229","lang":"PL","condition":"llmlingua2","gold":[7,3,8],"achieved_rate":0.0407239819,"orig_tokens":1547,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"PL","condition":"truncation","gold":[7,3,8],"achieved_rate":0.0407239819,"orig_tokens":1547,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32012R1229","lang":"PL","condition":"random","gold":[7,3,8],"achieved_rate":0.0407239819,"orig_tokens":1547,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1243","lang":"PL","condition":"full","gold":[20,6],"achieved_rate":null,"orig_tokens":2964,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"PL","condition":"no_context","gold":[20,6],"achieved_rate":null,"orig_tokens":2964,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32012R1243","lang":"PL","condition":"llmlingua2","gold":[20,6],"achieved_rate":0.0418353576,"orig_tokens":2964,"pred":[6,11,18],"raw":"7, 12, 19"}
+{"celex_id":"32012R1243","lang":"PL","condition":"truncation","gold":[20,6],"achieved_rate":0.0418353576,"orig_tokens":2964,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32012R1243","lang":"PL","condition":"random","gold":[20,6],"achieved_rate":0.0418353576,"orig_tokens":2964,"pred":[6,20],"raw":"7, 21"}
+{"celex_id":"32012R1247","lang":"PL","condition":"full","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3978,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"PL","condition":"no_context","gold":[7,12,2],"achieved_rate":null,"orig_tokens":3978,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1247","lang":"PL","condition":"llmlingua2","gold":[7,12,2],"achieved_rate":0.0329311212,"orig_tokens":3978,"pred":[2,11,15],"raw":"3, 12, 16"}
+{"celex_id":"32012R1247","lang":"PL","condition":"truncation","gold":[7,12,2],"achieved_rate":0.0329311212,"orig_tokens":3978,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1247","lang":"PL","condition":"random","gold":[7,12,2],"achieved_rate":0.0329311212,"orig_tokens":3978,"pred":[2,11,15,19],"raw":"3, 12, 16, 20"}
+{"celex_id":"32012R1259","lang":"PL","condition":"full","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2046,"pred":[5,6,11,15],"raw":"6, 7, 12, 16"}
+{"celex_id":"32012R1259","lang":"PL","condition":"no_context","gold":[18,15,5,6],"achieved_rate":null,"orig_tokens":2046,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1259","lang":"PL","condition":"llmlingua2","gold":[18,15,5,6],"achieved_rate":0.0219941349,"orig_tokens":2046,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32012R1259","lang":"PL","condition":"truncation","gold":[18,15,5,6],"achieved_rate":0.0219941349,"orig_tokens":2046,"pred":[6,15,20],"raw":"7, 16, 21"}
+{"celex_id":"32012R1259","lang":"PL","condition":"random","gold":[18,15,5,6],"achieved_rate":0.0219941349,"orig_tokens":2046,"pred":[6,19],"raw":"7, 20"}
+{"celex_id":"32013D0520","lang":"PL","condition":"full","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1482,"pred":[6,11,15],"raw":"12, 16, 7"}
+{"celex_id":"32013D0520","lang":"PL","condition":"no_context","gold":[3,5,6],"achieved_rate":null,"orig_tokens":1482,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013D0520","lang":"PL","condition":"llmlingua2","gold":[3,5,6],"achieved_rate":0.048582996,"orig_tokens":1482,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013D0520","lang":"PL","condition":"truncation","gold":[3,5,6],"achieved_rate":0.048582996,"orig_tokens":1482,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0520","lang":"PL","condition":"random","gold":[3,5,6],"achieved_rate":0.048582996,"orig_tokens":1482,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0631","lang":"PL","condition":"full","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1894,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"PL","condition":"no_context","gold":[3,8,2,18],"achieved_rate":null,"orig_tokens":1894,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013D0631","lang":"PL","condition":"llmlingua2","gold":[3,8,2,18],"achieved_rate":0.0464625132,"orig_tokens":1894,"pred":[2,5,11,15,19],"raw":"3, 6, 12, 16, 20"}
+{"celex_id":"32013D0631","lang":"PL","condition":"truncation","gold":[3,8,2,18],"achieved_rate":0.0464625132,"orig_tokens":1894,"pred":[8,11,15],"raw":"9, 12, 16"}
+{"celex_id":"32013D0631","lang":"PL","condition":"random","gold":[3,8,2,18],"achieved_rate":0.0464625132,"orig_tokens":1894,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"PL","condition":"full","gold":[0,17,6],"achieved_rate":null,"orig_tokens":4135,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0056","lang":"PL","condition":"no_context","gold":[0,17,6],"achieved_rate":null,"orig_tokens":4135,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0056","lang":"PL","condition":"llmlingua2","gold":[0,17,6],"achieved_rate":0.0401451028,"orig_tokens":4135,"pred":[6,11,17,20],"raw":"7, 12, 18, 21"}
+{"celex_id":"32013R0056","lang":"PL","condition":"truncation","gold":[0,17,6],"achieved_rate":0.0401451028,"orig_tokens":4135,"pred":[6,11,15,17],"raw":"7, 12, 16, 18"}
+{"celex_id":"32013R0056","lang":"PL","condition":"random","gold":[0,17,6],"achieved_rate":0.0401451028,"orig_tokens":4135,"pred":[11,15,17,20],"raw":"12, 16, 18, 21"}
+{"celex_id":"32013R0114","lang":"PL","condition":"full","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":4096,"pred":[8,11,15,20],"raw":"9, 12, 16, 21"}
+{"celex_id":"32013R0114","lang":"PL","condition":"no_context","gold":[1,4,20,8,15],"achieved_rate":null,"orig_tokens":4096,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0114","lang":"PL","condition":"llmlingua2","gold":[1,4,20,8,15],"achieved_rate":0.0400390625,"orig_tokens":4096,"pred":[8,11,14,20],"raw":"9, 12, 15, 21"}
+{"celex_id":"32013R0114","lang":"PL","condition":"truncation","gold":[1,4,20,8,15],"achieved_rate":0.0400390625,"orig_tokens":4096,"pred":[8,11,14,20],"raw":"9, 12, 15, 21"}
+{"celex_id":"32013R0114","lang":"PL","condition":"random","gold":[1,4,20,8,15],"achieved_rate":0.0400390625,"orig_tokens":4096,"pred":[8,11,15,19],"raw":"9, 12, 16, 20"}
+{"celex_id":"32013R0201","lang":"PL","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1724,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0201","lang":"PL","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1724,"pred":[10,11,15],"raw":"12, 16, 11"}
+{"celex_id":"32013R0201","lang":"PL","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.038863109,"orig_tokens":1724,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0201","lang":"PL","condition":"truncation","gold":[3,6],"achieved_rate":0.038863109,"orig_tokens":1724,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0201","lang":"PL","condition":"random","gold":[3,6],"achieved_rate":0.038863109,"orig_tokens":1724,"pred":[15,20],"raw":"16, 21"}
+{"celex_id":"32013R0368","lang":"PL","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":3095,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0368","lang":"PL","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":3095,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0368","lang":"PL","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0436187399,"orig_tokens":3095,"pred":[6,11,20],"raw":"7, 12, 21"}
+{"celex_id":"32013R0368","lang":"PL","condition":"truncation","gold":[3,6],"achieved_rate":0.0436187399,"orig_tokens":3095,"pred":[6,11,15,20],"raw":"7, 12, 16, 21"}
+{"celex_id":"32013R0368","lang":"PL","condition":"random","gold":[3,6],"achieved_rate":0.0436187399,"orig_tokens":3095,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32013R0545","lang":"PL","condition":"full","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1806,"pred":[11,17,20],"raw":"12, 18, 21"}
+{"celex_id":"32013R0545","lang":"PL","condition":"no_context","gold":[0,3,17],"achieved_rate":null,"orig_tokens":1806,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0545","lang":"PL","condition":"llmlingua2","gold":[0,3,17],"achieved_rate":0.0481727575,"orig_tokens":1806,"pred":[3,11,17],"raw":"4, 12, 18"}
+{"celex_id":"32013R0545","lang":"PL","condition":"truncation","gold":[0,3,17],"achieved_rate":0.0481727575,"orig_tokens":1806,"pred":[11,15,17],"raw":"18, 12, 16"}
+{"celex_id":"32013R0545","lang":"PL","condition":"random","gold":[0,3,17],"achieved_rate":0.0481727575,"orig_tokens":1806,"pred":[11,17],"raw":"18, 12"}
+{"celex_id":"32013R0855","lang":"PL","condition":"full","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":2118,"pred":[6,11,13,15,16,20],"raw":"7, 12, 14, 16, 17, 21"}
+{"celex_id":"32013R0855","lang":"PL","condition":"no_context","gold":[8,18,6,20],"achieved_rate":null,"orig_tokens":2118,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32013R0855","lang":"PL","condition":"llmlingua2","gold":[8,18,6,20],"achieved_rate":0.045325779,"orig_tokens":2118,"pred":[6,18],"raw":"7, 19"}
+{"celex_id":"32013R0855","lang":"PL","condition":"truncation","gold":[8,18,6,20],"achieved_rate":0.045325779,"orig_tokens":2118,"pred":[6,11,15],"raw":"7, 12, 16"}
+{"celex_id":"32013R0855","lang":"PL","condition":"random","gold":[8,18,6,20],"achieved_rate":0.045325779,"orig_tokens":2118,"pred":[6,11,13],"raw":"7, 12, 14"}
+{"celex_id":"32014D0395","lang":"PL","condition":"full","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2657,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"PL","condition":"no_context","gold":[3,1,6],"achieved_rate":null,"orig_tokens":2657,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0395","lang":"PL","condition":"llmlingua2","gold":[3,1,6],"achieved_rate":0.0477982687,"orig_tokens":2657,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"PL","condition":"truncation","gold":[3,1,6],"achieved_rate":0.0477982687,"orig_tokens":2657,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0395","lang":"PL","condition":"random","gold":[3,1,6],"achieved_rate":0.0477982687,"orig_tokens":2657,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32014D0658","lang":"PL","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1365,"pred":[5,10,11,13,15],"raw":"6, 11, 12, 14, 16"}
+{"celex_id":"32014D0658","lang":"PL","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1365,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0658","lang":"PL","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0336996337,"orig_tokens":1365,"pred":[5,10,11,15,18],"raw":"6, 11, 12, 16, 19"}
+{"celex_id":"32014D0658","lang":"PL","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0336996337,"orig_tokens":1365,"pred":[5,10,11,15],"raw":"11, 12, 16, 6"}
+{"celex_id":"32014D0658","lang":"PL","condition":"random","gold":[18,11,5],"achieved_rate":0.0336996337,"orig_tokens":1365,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014D0738","lang":"PL","condition":"full","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1609,"pred":[1,11,14,15,20],"raw":"2, 12, 15, 16, 21"}
+{"celex_id":"32014D0738","lang":"PL","condition":"no_context","gold":[12,7,14,20],"achieved_rate":null,"orig_tokens":1609,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0738","lang":"PL","condition":"llmlingua2","gold":[12,7,14,20],"achieved_rate":0.0397762585,"orig_tokens":1609,"pred":[11,20],"raw":"12, 21"}
+{"celex_id":"32014D0738","lang":"PL","condition":"truncation","gold":[12,7,14,20],"achieved_rate":0.0397762585,"orig_tokens":1609,"pred":[1,14,20],"raw":"2, 15, 21"}
+{"celex_id":"32014D0738","lang":"PL","condition":"random","gold":[12,7,14,20],"achieved_rate":0.0397762585,"orig_tokens":1609,"pred":[7,20],"raw":"8, 21"}
+{"celex_id":"32014D0902","lang":"PL","condition":"full","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2468,"pred":[2,4,8,11,15,19],"raw":"3, 5, 12, 16, 20, 9"}
+{"celex_id":"32014D0902","lang":"PL","condition":"no_context","gold":[4,11,19,8,18],"achieved_rate":null,"orig_tokens":2468,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014D0902","lang":"PL","condition":"llmlingua2","gold":[4,11,19,8,18],"achieved_rate":0.0360615883,"orig_tokens":2468,"pred":[2,4,8,11,19],"raw":"3, 5, 9, 12, 20"}
+{"celex_id":"32014D0902","lang":"PL","condition":"truncation","gold":[4,11,19,8,18],"achieved_rate":0.0360615883,"orig_tokens":2468,"pred":[2,4,8,11,15,19],"raw":"3, 5, 9, 12, 16, 20"}
+{"celex_id":"32014D0902","lang":"PL","condition":"random","gold":[4,11,19,8,18],"achieved_rate":0.0360615883,"orig_tokens":2468,"pred":[2,4,11,15,19],"raw":"3, 5, 12, 16, 20"}
+{"celex_id":"32014R0063","lang":"PL","condition":"full","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1554,"pred":[3,6,15,17],"raw":"4, 7, 16, 18"}
+{"celex_id":"32014R0063","lang":"PL","condition":"no_context","gold":[3,17,5,6],"achieved_rate":null,"orig_tokens":1554,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0063","lang":"PL","condition":"llmlingua2","gold":[3,17,5,6],"achieved_rate":0.0418275418,"orig_tokens":1554,"pred":[6,15,17],"raw":"7, 18, 16"}
+{"celex_id":"32014R0063","lang":"PL","condition":"truncation","gold":[3,17,5,6],"achieved_rate":0.0418275418,"orig_tokens":1554,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0063","lang":"PL","condition":"random","gold":[3,17,5,6],"achieved_rate":0.0418275418,"orig_tokens":1554,"pred":[6,17],"raw":"7, 18"}
+{"celex_id":"32014R0704","lang":"PL","condition":"full","gold":[3,6],"achieved_rate":null,"orig_tokens":1949,"pred":[11,15,17],"raw":"12, 16, 18"}
+{"celex_id":"32014R0704","lang":"PL","condition":"no_context","gold":[3,6],"achieved_rate":null,"orig_tokens":1949,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0704","lang":"PL","condition":"llmlingua2","gold":[3,6],"achieved_rate":0.0477167778,"orig_tokens":1949,"pred":[11,17],"raw":"18, 12"}
+{"celex_id":"32014R0704","lang":"PL","condition":"truncation","gold":[3,6],"achieved_rate":0.0477167778,"orig_tokens":1949,"pred":[6,11,15,17],"raw":"7, 18, 12, 16"}
+{"celex_id":"32014R0704","lang":"PL","condition":"random","gold":[3,6],"achieved_rate":0.0477167778,"orig_tokens":1949,"pred":[11,17,20],"raw":"12, 18, 21"}
+{"celex_id":"32014R0811","lang":"PL","condition":"full","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1406,"pred":[5,10,11,13,15],"raw":"6, 11, 12, 14, 16"}
+{"celex_id":"32014R0811","lang":"PL","condition":"no_context","gold":[18,11,5],"achieved_rate":null,"orig_tokens":1406,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0811","lang":"PL","condition":"llmlingua2","gold":[18,11,5],"achieved_rate":0.0469416785,"orig_tokens":1406,"pred":[5,10,11,15,18],"raw":"6, 11, 12, 16, 19"}
+{"celex_id":"32014R0811","lang":"PL","condition":"truncation","gold":[18,11,5],"achieved_rate":0.0469416785,"orig_tokens":1406,"pred":[5,10,11,15],"raw":"6, 11, 12, 16"}
+{"celex_id":"32014R0811","lang":"PL","condition":"random","gold":[18,11,5],"achieved_rate":0.0469416785,"orig_tokens":1406,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R0817","lang":"PL","condition":"full","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1445,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R0817","lang":"PL","condition":"no_context","gold":[3,18,17,5],"achieved_rate":null,"orig_tokens":1445,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32014R0817","lang":"PL","condition":"llmlingua2","gold":[3,18,17,5],"achieved_rate":0.0429065744,"orig_tokens":1445,"pred":[6,17],"raw":"7, 18"}
+{"celex_id":"32014R0817","lang":"PL","condition":"truncation","gold":[3,18,17,5],"achieved_rate":0.0429065744,"orig_tokens":1445,"pred":[3,6,17],"raw":"4, 7, 18"}
+{"celex_id":"32014R0817","lang":"PL","condition":"random","gold":[3,18,17,5],"achieved_rate":0.0429065744,"orig_tokens":1445,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"PL","condition":"full","gold":[3,17,18],"achieved_rate":null,"orig_tokens":3343,"pred":[3,6,11,15,17,19],"raw":"4, 7, 12, 16, 18, 20"}
+{"celex_id":"32014R1166","lang":"PL","condition":"no_context","gold":[3,17,18],"achieved_rate":null,"orig_tokens":3343,"pred":[11,15],"raw":"12, 16"}
+{"celex_id":"32014R1166","lang":"PL","condition":"llmlingua2","gold":[3,17,18],"achieved_rate":0.038887227,"orig_tokens":3343,"pred":[6,11,17],"raw":"7, 18, 12"}
+{"celex_id":"32014R1166","lang":"PL","condition":"truncation","gold":[3,17,18],"achieved_rate":0.038887227,"orig_tokens":3343,"pred":[3,6,15,17],"raw":"4, 7, 18, 16"}
+{"celex_id":"32014R1166","lang":"PL","condition":"random","gold":[3,17,18],"achieved_rate":0.038887227,"orig_tokens":3343,"pred":[3,6,11,15],"raw":"4, 7, 12, 16"}
+{"celex_id":"32015D0072","lang":"PL","condition":"full","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1339,"pred":[11,15,20],"raw":"12, 16, 21"}
+{"celex_id":"32015D0072","lang":"PL","condition":"no_context","gold":[12,19,20],"achieved_rate":null,"orig_tokens":1339,"pred":[10,11,15],"raw":"12, 11, 16"}
+{"celex_id":"32015D0072","lang":"PL","condition":"llmlingua2","gold":[12,19,20],"achieved_rate":0.0425690814,"orig_tokens":1339,"pred":[11,15,18,20],"raw":"21, 16, 12, 19"}
+{"celex_id":"32015D0072","lang":"PL","condition":"truncation","gold":[12,19,20],"achieved_rate":0.0425690814,"orig_tokens":1339,"pred":[15,20],"raw":"21, 16"}
+{"celex_id":"32015D0072","lang":"PL","condition":"random","gold":[12,19,20],"achieved_rate":0.0425690814,"orig_tokens":1339,"pred":[11,15,20],"raw":"21, 12, 16"}

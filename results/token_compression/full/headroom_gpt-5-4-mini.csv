@@ -1,0 +1,11 @@
+lang,ll2_mbert,llmlingua2,random,tfidf,truncation
+AR,,0.75,,,
+EN,0.75,0.75,,,
+ET,0.75,0.75,,,
+FI,,0.75,,,
+HI,,,,,
+LT,,0.75,,,
+LV,,,,,
+PL,0.75,0.75,,,
+UK,0.75,,,,
+ZH,,,,,
